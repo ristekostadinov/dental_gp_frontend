@@ -1,7 +1,7 @@
 import { Routes } from '@angular/router';
 import { RegisterComponent } from './components/register/register.component';
 import { LoginComponent } from './components/login/login.component';
-import { AdminComponent } from './components/admin/admin.component';
+import { UsersComponent } from './components/users/users.component';
 import { section } from './section';
 import { authGuard } from './guards/AuthGuard';
 import { NavComponent } from './components/shared/nav/nav.component';
@@ -20,41 +20,14 @@ export const routes: Routes = [
     component: NavComponent,
     canActivate: [authGuard],
     children: [
-      { path: 'admin-panel', component: AdminComponent },
+      { matcher: section('users'), component: UsersComponent },
       {
-        path: 'admin-panel/edit-user/:id',
-        loadComponent: () =>
-          import('./components/edit-user/edit-user.component').then((m) => m.EditUserComponent),
+        matcher: section('patients'),
+        loadComponent: () => import('./components/patients/patients.component').then((m) => m.PatientsComponent),
       },
       {
-        path: 'patient-list',
-        loadComponent: () =>
-          import('./components/patient-list/patient-list.component').then((m) => m.PatientListComponent),
-      },
-      {
-        path: 'create-patient',
-        loadComponent: () =>
-          import('./components/create-patient/create-patient.component').then((m) => m.CreatePatientComponent),
-      },
-      {
-        path: 'patient-list/edit-patient/:id',
-        loadComponent: () =>
-          import('./components/edit-patient/edit-patient.component').then((m) => m.EditPatientComponent),
-      },
-      {
-        path: 'resource-list',
-        loadComponent: () =>
-          import('./components/resource-list/resource-list.component').then((m) => m.ResourceListComponent),
-      },
-      {
-        path: 'create-resource',
-        loadComponent: () =>
-          import('./components/create-resource/create-resource.component').then((m) => m.CreateResourceComponent),
-      },
-      {
-        path: 'resource-list/edit-resource/:id',
-        loadComponent: () =>
-          import('./components/edit-resource/edit-resource.component').then((m) => m.EditResourceComponent),
+        matcher: section('clinics'),
+        loadComponent: () => import('./components/clinics/clinics.component').then((m) => m.ClinicsComponent),
       },
       {
         path: 'appointment-calendar',

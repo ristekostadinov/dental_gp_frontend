@@ -19,12 +19,12 @@ interface Page {
 export class NavComponent {
   menuOpen = signal(false);
   pages: Page[] = [
-    { name: $localize`Patients`, route: '/patient-list' },
-    { name: $localize`Clinics`, route: '/resource-list' },
+    { name: $localize`Patients`, route: '/patients' },
+    { name: $localize`Clinics`, route: '/clinics' },
     { name: $localize`Services`, route: '/services' },
     { name: $localize`Categories`, route: '/categories' },
     { name: $localize`Cities`, route: '/cities' },
-    { name: $localize`Users`, route: '/admin-panel' },
+    { name: $localize`Users`, route: '/users' },
   ];
 
   constructor(private router: Router, private authService: AuthService) {}

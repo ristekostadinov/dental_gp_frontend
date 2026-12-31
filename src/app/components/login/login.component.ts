@@ -33,7 +33,7 @@ export class LoginComponent {
     const { email, password } = this.loginForm.getRawValue();
     this.busy.set(true);
     this._auth.login(email, password).subscribe({
-      next: () => this._router.navigate(['/admin-panel']),
+      next: () => this._router.navigate(['/users']),
       error: (err: unknown) => {
         this.busy.set(false);
         this.error.set(this.messageFor(err));
