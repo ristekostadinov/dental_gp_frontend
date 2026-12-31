@@ -1,69 +1,27 @@
-<div class="auth-page">
-  <mat-card class="auth-card">
-    <mat-card-header>
-      <mat-card-title i18n>Sign in</mat-card-title>
-      <mat-card-subtitle i18n>Enter your credentials</mat-card-subtitle>
-    </mat-card-header>
-    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
-      <mat-form-field class="example-full-width">
-        <mat-label i18n>Email</mat-label>
-        <input
-          type="email"
-          matInput
-          formControlName="email"
-          placeholder="Ex. pat@example.com" i18n-placeholder
-        />
-        @if (email?.hasError('email') && !email?.hasError('required')) {
-        <mat-error i18n>Please enter a valid email address</mat-error>
-        } @if (email?.hasError('required')) {
-        <mat-error i18n>Email is <strong>required</strong></mat-error>
-        }
-      </mat-form-field>
-      <mat-form-field>
-        <mat-label i18n>Password</mat-label>
-        <input
-          matInput
-          formControlName="password"
-          [type]="hide() ? 'password' : 'text'"
-        />
-        <button
-          mat-icon-button
-          matSuffix
-          (click)="clickEvent($event)"
-          [attr.aria-label]="'Hide password'" i18n-aria-label
-          [attr.aria-pressed]="hide()"
-        >
-          <mat-icon>{{ hide() ? "visibility_off" : "visibility" }}</mat-icon>
-        </button>
+<app-auth-layout>
+  <h1 class="page-title" i18n>Staff log in</h1>
+  <p class="mt-1.5 text-soft" i18n>For clinic staff and admins.</p>
 
-        @if(password?.hasError('required')){
-        <mat-error i18n>Password is <strong>required</strong></mat-error>
-        } @if(password?.hasError('minlength') &&
-        !password?.hasError('required')){
-        <mat-error i18n>Password have to be at least 8 characters</mat-error>
-        }
-      </mat-form-field>
-      <div class="auth-buttons">
-        <button
-          mat-stroked-button
-          color="primary"
-          type="submit"
-          class="w-75"
-          [disabled]="!loginForm.valid"
-        >
-          <span i18n>Login</span>
-        </button>
-
-        <button
-          routerLink="/register"
-          mat-flat-button
-          class="btn-tertiary"
-          type="submit"
-          class="w-75"
-        >
-          <span i18n>Create Account</span>
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="panel mt-6 space-y-5" novalidate>
+    <div>
+      <label for="email" class="field-label" i18n>Email</label>
+      <input id="email" type="email" autocomplete="username" formControlName="email" class="field" />
+      <app-field-error [control]="loginForm.controls.email" />
+    </div>
+    <div>
+      <label for="password" class="field-label" i18n>Password</label>
+      <div class="relative">
+        <input id="password" [type]="hide() ? 'password' : 'text'" autocomplete="current-password" formControlName="password" class="field pr-20" />
+        <button type="button" [attr.aria-pressed]="!hide()" (click)="hide.set(!hide())" class="absolute inset-y-0 right-0 px-4 font-semibold text-brand">
+          @if (hide()) {<ng-container i18n>Show</ng-container>} @else {<ng-container i18n>Hide</ng-container>}
         </button>
       </div>
-    </form>
-  </mat-card>
-</div>
+      <app-field-error [control]="loginForm.controls.password" />
+    </div>
+    @if (error()) {
+    <p role="alert" class="alert">{{ error() }}</p>
+    }
+    <button type="submit" class="btn-primary w-full" [disabled]="busy()" i18n>Log in</button>
+    <p class="text-muted" i18n>No account? Ask an admin to add you.</p>
+  </form>
+</app-auth-layout>

@@ -1,84 +1,53 @@
-<!-- ...existing code... -->
-<mat-sidenav-container class="sidenav-container">
-  <mat-sidenav
-    #drawer
-    class="app-sidenav"
-    fixedInViewport
-    [attr.role]="(isHandset$ | async) ? 'dialog' : 'navigation'"
-    [mode]="(isHandset$ | async) ? 'over' : 'side'"
-    [opened]="(isHandset$ | async) === false"
+<div class="lg:flex">
+  <header
+    class="on-navy bg-navy px-4 text-white lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[233px] lg:shrink-0 lg:flex-col lg:overflow-y-auto lg:pb-7 lg:pt-6"
+    [class.max-lg:min-h-screen]="menuOpen()"
   >
-    <mat-toolbar class="sidenav-toolbar" color="primary">
-      <div class="sidenav-user">
-        <mat-icon class="user-avatar" aria-hidden="true"
-          >account_circle</mat-icon
-        >
-        @if(currentUser != null) {
-        <div class="user-info">
-          <div class="user-name">
-            <span i18n>Username:</span> {{ currentUser?.username || "User" }}
-          </div>
-          <div class="user-role">
-            <span i18n>Roles:</span>
-            @if((currentUser?.roles?.length) === 0) {
-              <span i18n>No roles assigned</span>
-             }
-            
-            @if(currentUser?.roles) { @for(role of currentUser.roles; track role) {
-            {{ role.name  }},
-            } }
-          </div>
-        </div>
-        }
-      </div>
-    </mat-toolbar>
-
-    <mat-nav-list>
-      @for(page of pages; track page) {
-      <a
-        mat-list-item
-        routerLink="{{ page.route }}"
-        routerLinkActive="active-link"
-        routerLinkActiveOptions="{ exact: true }"
-      >
-        @if(page.name == 'patients_list'){
-        <mat-icon matListIcon svgIcon="patient_list"></mat-icon>
-        <span matLine>{{ page.name }}</span>
-        } @else {
-        <mat-icon matListIcon>{{ page.icon || "chevron_right" }}</mat-icon>
-        <span matLine>{{ page.name }}</span>
-        }
-      </a>
-      }
-
-      <mat-divider></mat-divider>
-
-      <a mat-list-item (click)="logout(); drawer.toggle()" aria-label="Logout">
-        <mat-icon matListIcon>exit_to_app</mat-icon>
-        <span matLine i18n>Logout</span>
-      </a>
-    </mat-nav-list>
-  </mat-sidenav>
-
-  <mat-sidenav-content>
-    <mat-toolbar color="primary" class="main-toolbar">
-      @if(isHandset$ | async) {
+    <div class="flex min-h-[68px] items-center justify-between gap-3 lg:min-h-0 lg:px-2">
+      <app-brand />
       <button
         type="button"
-        aria-label="Toggle sidenav"
-        mat-icon-button
-        (click)="drawer.toggle()"
+        (click)="menuOpen.set(!menuOpen())"
+        [attr.aria-expanded]="menuOpen()"
+        aria-controls="menu"
+        aria-label="Menu"
+        i18n-aria-label
+        class="flex size-11 shrink-0 items-center justify-center rounded-control border border-navy-edge lg:hidden"
       >
-        <mat-icon aria-label="Side nav toggle icon">menu</mat-icon>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          @if (menuOpen()) {
+          <path d="M6 6l12 12M18 6L6 18" />
+          } @else {
+          <path d="M4 7h16M4 12h16M4 17h16" />
+          }
+        </svg>
       </button>
-      }
+    </div>
 
-      <span class="app-title" i18n>Admin Application</span>
+    <div id="menu" class="lg:mt-7 lg:flex lg:grow lg:flex-col" [class.max-lg:hidden]="!menuOpen()">
+      <nav aria-label="Main" i18n-aria-label>
+        @for (page of pages; track page.route) {
+        <a
+          [routerLink]="page.route"
+          routerLinkActive="font-semibold text-white! lg:bg-navy-active"
+          ariaCurrentWhenActive="page"
+          (click)="menuOpen.set(false)"
+          class="flex min-h-[49px] items-center border-t border-navy-line px-1 font-medium hover:underline lg:mb-1 lg:min-h-11 lg:rounded-control lg:border-0 lg:px-3.5 lg:text-navy-text"
+          >{{ page.name }}</a
+        >
+        }
+      </nav>
+      <div class="flex items-center justify-between gap-3 border-t border-navy-line px-1 py-3.5 lg:mt-auto lg:block lg:px-3.5 lg:pb-0">
+        <div class="min-w-0">
+          <p class="break-words font-semibold">{{ username }}</p>
+          <p class="text-sm text-navy-text">{{ role }}</p>
+        </div>
+        <button type="button" (click)="logout()" class="min-h-11 shrink-0 underline lg:mt-1" i18n>Log out</button>
+      </div>
+    </div>
+  </header>
 
-      <span class="spacer"></span>
-    </mat-toolbar>
-
-    <router-outlet></router-outlet>
-  </mat-sidenav-content>
-</mat-sidenav-container>
-<!-- ...existing code... -->
+  <main class="min-w-0 flex-1 px-4 py-5 lg:p-7" [class.max-lg:hidden]="menuOpen()">
+    <router-outlet />
+  </main>
+</div>

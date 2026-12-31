@@ -2,7 +2,7 @@ import { Routes } from '@angular/router';
 import { RegisterComponent } from './components/register/register.component';
 import { LoginComponent } from './components/login/login.component';
 import { AdminComponent } from './components/admin/admin.component';
-import { AuthGuard } from './guards/AuthGuard';
+import { authGuard } from './guards/AuthGuard';
 import { NavComponent } from './components/shared/nav/nav.component';
 
 export const routes: Routes = [
@@ -17,8 +17,7 @@ export const routes: Routes = [
   {
     path: '',
     component: NavComponent,
-    canActivate: [AuthGuard],
-    canActivateChild: [AuthGuard],
+    canActivate: [authGuard],
     children: [
       { path: 'admin-panel', component: AdminComponent },
       {
