@@ -4,22 +4,6 @@ import { LoginComponent } from './components/login/login.component';
 import { AdminComponent } from './components/admin/admin.component';
 import { AuthGuard } from './guards/AuthGuard';
 import { NavComponent } from './components/shared/nav/nav.component';
-import { EditUserComponent } from './components/edit-user/edit-user.component';
-import { PatientListComponent } from './components/patient-list/patient-list.component';
-import { CreatePatientComponent } from './components/create-patient/create-patient.component';
-import { EditPatientComponent } from './components/edit-patient/edit-patient.component';
-import { CategoriesListComponent } from './components/categories-list/categories-list.component';
-import { CreateCategoryComponent } from './components/create-category/create-category.component';
-import { EditCategoryComponent } from './components/edit-category/edit-category.component';
-import { DentalServiceListComponent } from './components/dental-service-list/dental-service-list.component';
-import { CreateDentalServiceComponent } from './components/create-dental-service/create-dental-service.component';
-import { EditDentalServiceComponent } from './components/edit-dental-service/edit-dental-service.component';
-import { ResourceListComponent } from './components/resource-list/resource-list.component';
-import { CreateResourceComponent } from './components/create-resource/create-resource.component';
-import { EditResourceComponent } from './components/edit-resource/edit-resource.component';
-import { LocationListComponent } from './components/location-list/location-list.component';
-import { LocationPreviewComponent } from './components/location-preview/location-preview.component';
-import { AppointmentCalendarComponent } from './components/appointment-calendar/appointment-calendar.component';
 
 export const routes: Routes = [
   // Redirect the root path to /login
@@ -37,40 +21,86 @@ export const routes: Routes = [
     canActivateChild: [AuthGuard],
     children: [
       { path: 'admin-panel', component: AdminComponent },
-      { path: 'admin-panel/edit-user/:id', component: EditUserComponent },
-      { path: 'patient-list', component: PatientListComponent },
-      { path: 'create-patient', component: CreatePatientComponent },
+      {
+        path: 'admin-panel/edit-user/:id',
+        loadComponent: () =>
+          import('./components/edit-user/edit-user.component').then((m) => m.EditUserComponent),
+      },
+      {
+        path: 'patient-list',
+        loadComponent: () =>
+          import('./components/patient-list/patient-list.component').then((m) => m.PatientListComponent),
+      },
+      {
+        path: 'create-patient',
+        loadComponent: () =>
+          import('./components/create-patient/create-patient.component').then((m) => m.CreatePatientComponent),
+      },
       {
         path: 'patient-list/edit-patient/:id',
-        component: EditPatientComponent,
+        loadComponent: () =>
+          import('./components/edit-patient/edit-patient.component').then((m) => m.EditPatientComponent),
       },
-      { path: 'category-list', component: CategoriesListComponent },
-      { path: 'create-category', component: CreateCategoryComponent },
+      {
+        path: 'category-list',
+        loadComponent: () =>
+          import('./components/categories-list/categories-list.component').then((m) => m.CategoriesListComponent),
+      },
+      {
+        path: 'create-category',
+        loadComponent: () =>
+          import('./components/create-category/create-category.component').then((m) => m.CreateCategoryComponent),
+      },
       {
         path: 'category-list/edit-category/:id',
-        component: EditCategoryComponent,
+        loadComponent: () =>
+          import('./components/edit-category/edit-category.component').then((m) => m.EditCategoryComponent),
       },
-      { path: 'dental-service-list', component: DentalServiceListComponent },
+      {
+        path: 'dental-service-list',
+        loadComponent: () =>
+          import('./components/dental-service-list/dental-service-list.component').then((m) => m.DentalServiceListComponent),
+      },
       {
         path: 'create-dental-service',
-        component: CreateDentalServiceComponent,
+        loadComponent: () =>
+          import('./components/create-dental-service/create-dental-service.component').then((m) => m.CreateDentalServiceComponent),
       },
       {
         path: 'dental-service-list/edit-dental-service/:id',
-        component: EditDentalServiceComponent,
+        loadComponent: () =>
+          import('./components/edit-dental-service/edit-dental-service.component').then((m) => m.EditDentalServiceComponent),
       },
-      { path: 'resource-list', component: ResourceListComponent },
-      { path: 'create-resource', component: CreateResourceComponent },
+      {
+        path: 'resource-list',
+        loadComponent: () =>
+          import('./components/resource-list/resource-list.component').then((m) => m.ResourceListComponent),
+      },
+      {
+        path: 'create-resource',
+        loadComponent: () =>
+          import('./components/create-resource/create-resource.component').then((m) => m.CreateResourceComponent),
+      },
       {
         path: 'resource-list/edit-resource/:id',
-        component: EditResourceComponent,
+        loadComponent: () =>
+          import('./components/edit-resource/edit-resource.component').then((m) => m.EditResourceComponent),
       },
-      { path: 'location-list', component: LocationListComponent },
+      {
+        path: 'location-list',
+        loadComponent: () =>
+          import('./components/location-list/location-list.component').then((m) => m.LocationListComponent),
+      },
       {
         path: 'location-list/location/:id',
-        component: LocationPreviewComponent,
+        loadComponent: () =>
+          import('./components/location-preview/location-preview.component').then((m) => m.LocationPreviewComponent),
       },
-      { path: 'appointment-calendar', component: AppointmentCalendarComponent },
+      {
+        path: 'appointment-calendar',
+        loadComponent: () =>
+          import('./components/appointment-calendar/appointment-calendar.component').then((m) => m.AppointmentCalendarComponent),
+      },
     ],
   },
 
