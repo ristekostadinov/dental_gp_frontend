@@ -12,7 +12,7 @@ export class PatientService {
   constructor(private _httpClient: HttpClient) { }
 
   save(body: PatientRequest){
-    return this._httpClient.post<PatientRequest>(`${environment.apiUrl}api/patients`,body)
+    return this._httpClient.post<Patient>(`${environment.apiUrl}api/patients`,body)
   }
 
   findAll(): Observable<PatientDTO[]>{
@@ -24,7 +24,7 @@ export class PatientService {
   }
 
   edit(id: string, body: PatientRequest){
-    return this._httpClient.put<PatientRequest>(`${environment.apiUrl}api/patients/${id}`, body);
+    return this._httpClient.put<Patient>(`${environment.apiUrl}api/patients/${id}`, body);
   }
 
   delete(id: string){

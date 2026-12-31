@@ -12,7 +12,7 @@ export class ResourceService {
   constructor(private _httpClient: HttpClient) {}
 
   save(body: ResourceRequest) {
-    return this._httpClient.post<ResourceRequest>(
+    return this._httpClient.post<Resource>(
       `${environment.apiUrl}api/resources`,
       body
     );
@@ -34,7 +34,7 @@ export class ResourceService {
   }
 
   edit(id: string, body: ResourceRequest) {
-    return this._httpClient.put<ResourceRequest>(
+    return this._httpClient.put<Resource>(
       `${environment.apiUrl}api/resources/${id}`,
       body
     );

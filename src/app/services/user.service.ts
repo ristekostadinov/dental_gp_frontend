@@ -20,7 +20,7 @@ export class UserService {
   }
 
   update(id: string, body: EditUserRequest){
-    return this._httpClient.put<EditUserRequest>(`${environment.apiUrl}api/users/${id}`, body);
+    return this._httpClient.put<User>(`${environment.apiUrl}api/users/${id}`, body);
   }
 
   delete(id: string){

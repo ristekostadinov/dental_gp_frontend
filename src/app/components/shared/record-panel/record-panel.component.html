@@ -1,0 +1,36 @@
+<app-side-panel [title]="title" [backLabel]="backLabel" [backLink]="state.link">
+  @if (state.loadFailed()) {
+  <p role="alert" class="alert" i18n>This record couldn't be loaded.</p>
+  <button type="button" class="btn-secondary mt-3" (click)="state.load()" i18n>Try again</button>
+  } @else if (!state.ready) {
+  <p role="status" class="text-muted" i18n>Loading…</p>
+  } @else {
+  <form (submit)="$event.preventDefault(); state.save()" class="space-y-4" novalidate>
+    <ng-content></ng-content>
+    @if (state.error()) {
+    <p role="alert" class="alert">{{ state.error() }}</p>
+    }
+    @if (!readOnly) {
+    <button type="submit" class="btn-primary w-full" [disabled]="state.busy()">
+      @if (state.isNew) {<ng-container i18n>Save</ng-container>} @else {<ng-container i18n>Save changes</ng-container>}
+    </button>
+    }
+    <p role="status" class="text-soft empty:hidden">@if (state.saved()) {<ng-container i18n>Changes saved.</ng-container>}</p>
+  </form>
+  @if (deleteLabel && !state.isNew) {
+  @for (id of [state.id]; track id) {
+  <app-confirm
+    class="mt-4 block"
+    [label]="deleteLabel"
+    [question]="question"
+    detail="This can't be undone."
+    i18n-detail
+    yes="Yes, delete"
+    i18n-yes
+    no="Keep"
+    i18n-no
+    [busy]="state.busy()"
+    (confirmed)="state.delete()"
+  />
+  } } }
+</app-side-panel>

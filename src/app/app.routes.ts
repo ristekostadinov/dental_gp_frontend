@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { RegisterComponent } from './components/register/register.component';
 import { LoginComponent } from './components/login/login.component';
 import { AdminComponent } from './components/admin/admin.component';
+import { section } from './section';
 import { authGuard } from './guards/AuthGuard';
 import { NavComponent } from './components/shared/nav/nav.component';
 
@@ -41,36 +42,6 @@ export const routes: Routes = [
           import('./components/edit-patient/edit-patient.component').then((m) => m.EditPatientComponent),
       },
       {
-        path: 'category-list',
-        loadComponent: () =>
-          import('./components/categories-list/categories-list.component').then((m) => m.CategoriesListComponent),
-      },
-      {
-        path: 'create-category',
-        loadComponent: () =>
-          import('./components/create-category/create-category.component').then((m) => m.CreateCategoryComponent),
-      },
-      {
-        path: 'category-list/edit-category/:id',
-        loadComponent: () =>
-          import('./components/edit-category/edit-category.component').then((m) => m.EditCategoryComponent),
-      },
-      {
-        path: 'dental-service-list',
-        loadComponent: () =>
-          import('./components/dental-service-list/dental-service-list.component').then((m) => m.DentalServiceListComponent),
-      },
-      {
-        path: 'create-dental-service',
-        loadComponent: () =>
-          import('./components/create-dental-service/create-dental-service.component').then((m) => m.CreateDentalServiceComponent),
-      },
-      {
-        path: 'dental-service-list/edit-dental-service/:id',
-        loadComponent: () =>
-          import('./components/edit-dental-service/edit-dental-service.component').then((m) => m.EditDentalServiceComponent),
-      },
-      {
         path: 'resource-list',
         loadComponent: () =>
           import('./components/resource-list/resource-list.component').then((m) => m.ResourceListComponent),
@@ -86,19 +57,21 @@ export const routes: Routes = [
           import('./components/edit-resource/edit-resource.component').then((m) => m.EditResourceComponent),
       },
       {
-        path: 'location-list',
-        loadComponent: () =>
-          import('./components/location-list/location-list.component').then((m) => m.LocationListComponent),
-      },
-      {
-        path: 'location-list/location/:id',
-        loadComponent: () =>
-          import('./components/location-preview/location-preview.component').then((m) => m.LocationPreviewComponent),
-      },
-      {
         path: 'appointment-calendar',
         loadComponent: () =>
           import('./components/appointment-calendar/appointment-calendar.component').then((m) => m.AppointmentCalendarComponent),
+      },
+      {
+        matcher: section('categories'),
+        loadComponent: () => import('./components/categories/categories.component').then((m) => m.CategoriesComponent),
+      },
+      {
+        matcher: section('services'),
+        loadComponent: () => import('./components/services/services.component').then((m) => m.ServicesComponent),
+      },
+      {
+        path: 'cities',
+        loadComponent: () => import('./components/cities/cities.component').then((m) => m.CitiesComponent),
       },
     ],
   },

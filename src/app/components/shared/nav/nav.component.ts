@@ -21,9 +21,9 @@ export class NavComponent {
   pages: Page[] = [
     { name: $localize`Patients`, route: '/patient-list' },
     { name: $localize`Clinics`, route: '/resource-list' },
-    { name: $localize`Services`, route: '/dental-service-list' },
-    { name: $localize`Categories`, route: '/category-list' },
-    { name: $localize`Cities`, route: '/location-list' },
+    { name: $localize`Services`, route: '/services' },
+    { name: $localize`Categories`, route: '/categories' },
+    { name: $localize`Cities`, route: '/cities' },
     { name: $localize`Users`, route: '/admin-panel' },
   ];
 
