@@ -120,7 +120,6 @@ export class EditUserComponent implements OnInit {
       finalRolesId.push(el);
    })
 
-    console.log(finalRolesId);
     let value = this.editUserForm.getRawValue();
     if(value.firstName != null && value.lastName!=null && value.username!=null && value.email != null && value.password != null){
       let editUserRequest : EditUserRequest = {
@@ -145,8 +144,6 @@ export class EditUserComponent implements OnInit {
 
   isChecked(role : AbstractControl){
     if(typeof(role.value) === 'number'){
-      if (this.selectedRoles.includes(role.value))
-        console.log(role.value);
         return 'checked';
     }
    return 'unchecked'

@@ -1,6 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
-import { Appointment, AppointmentDTO, AppointmentRequest } from '../components/domains/Appointment';
+import { Appointment, AppointmentDTO, AppointmentRequest } from '../domains/Appointment';
 import { environment } from '../../envinronments/environment';
 import { Observable } from 'rxjs';
 

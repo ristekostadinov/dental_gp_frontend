@@ -39,7 +39,6 @@ export class NavComponent implements OnInit {
   ngOnInit(): void {
     try{
       this.user = JSON.parse(localStorage.getItem('currentUser') || 'null');
-      console.log("NavComponent - currentUser:", this.user);
     }
     catch(error){
       console.error("NavComponent - Error parsing currentUser from localStorage:", error);
