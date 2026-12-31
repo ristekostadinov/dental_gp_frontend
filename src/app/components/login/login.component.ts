@@ -1,86 +1,53 @@
-import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
-import {
-  FormControl,
-  FormGroup,
-  ReactiveFormsModule,
-  Validators,
-} from '@angular/forms';
-import { MatButton } from '@angular/material/button';
-import { MatError, MatFormField, MatLabel } from '@angular/material/form-field';
-import { MatIcon } from '@angular/material/icon';
-import { AuthService } from '../../services/auth.service';
-import { Router, RouterLink } from '@angular/router';
-import { MatInput } from '@angular/material/input';
-import { BroadcastService } from '../../services/broadcast.service';
-import { MatCardModule } from '@angular/material/card';
-import { MatSnackBar } from '@angular/material/snack-bar';
+import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { HttpErrorResponse } from '@angular/common/http';
+import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { Router } from '@angular/router';
+import { AuthService, NotStaffError } from '../../services/auth.service';
+import { AuthLayoutComponent } from '../shared/auth-layout/auth-layout.component';
+import { FieldErrorComponent } from '../shared/field-error/field-error.component';
 
 @Component({
   selector: 'app-login',
-  imports: [
-    MatFormField,
-    MatButton,
-    MatLabel,
-    MatIcon,
-    RouterLink,
-    ReactiveFormsModule,
-    MatInput,
-    MatCardModule,
-    MatError
-  ],
+  imports: [ReactiveFormsModule, AuthLayoutComponent, FieldErrorComponent],
   templateUrl: './login.component.html',
   changeDetection: ChangeDetectionStrategy.Eager,
-  styleUrl: './login.component.css',
 })
 export class LoginComponent {
   hide = signal(true);
+  busy = signal(false);
+  error = signal('');
 
   loginForm = new FormGroup({
-    email: new FormControl('', [Validators.required, Validators.email]),
-    password: new FormControl('', [
-      Validators.required,
-      Validators.minLength(8),
-    ]),
+    email: new FormControl('', { nonNullable: true, validators: [Validators.required, Validators.email] }),
+    password: new FormControl('', { nonNullable: true, validators: [Validators.required] }),
   });
-  constructor(
-    private _auth: AuthService,
-    private broadcastService: BroadcastService,
-    private _router: Router,
-    private snackbar: MatSnackBar
-  ) {}
 
-  clickEvent(event: MouseEvent) {
-    this.hide.set(!this.hide());
-    event.stopPropagation();
-  }
+  constructor(private _auth: AuthService, private _router: Router) {}
 
   onSubmit() {
-    this.broadcastService.broadcastLogout();
-    const { email, password } = this.loginForm.value;
-    console.log(email, password);
+    this.error.set('');
+    if (this.loginForm.invalid) {
+      this.loginForm.markAllAsTouched();
+      return;
+    }
+    const { email, password } = this.loginForm.getRawValue();
+    this.busy.set(true);
     this._auth.login(email, password).subscribe({
-      next: () => {
-        this._router.navigate(['/admin-panel']);
-      },
-      error: (err) => {
-        // Handle invalid credentials or other errors here
-        console.error('Login error:', err);
-
-        this.snackbar.open('Invalid email or password', 'Close', {
-          duration: 3000,
-          horizontalPosition: 'center',
-          verticalPosition: 'top',
-          panelClass: ['error-snackbar'], // optional styling class
-        });
+      next: () => this._router.navigate(['/appointments']),
+      error: (err: unknown) => {
+        this.busy.set(false);
+        this.error.set(this.messageFor(err));
       },
     });
   }
 
-  get email(){
-    return this.loginForm.get('email');
-  }
-
-  get password(){
-    return this.loginForm.get('password');
+  private messageFor(err: unknown): string {
+    if (err instanceof NotStaffError) {
+      return $localize`This account is for patients. Ask an admin for staff access.`;
+    }
+    if (err instanceof HttpErrorResponse && err.status === 401) {
+      return $localize`Wrong email or password.`;
+    }
+    return $localize`Logging in didn't work. Try again in a moment.`;
   }
 }

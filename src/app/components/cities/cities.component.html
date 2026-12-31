@@ -1,0 +1,31 @@
+<div class="mb-5 flex flex-wrap items-baseline gap-x-5 gap-y-1 lg:min-h-[46px] lg:items-center">
+  <h1 class="page-title" i18n>Cities</h1>
+  <p class="text-soft" i18n>Patients choose from this list. It can't be changed here.</p>
+</div>
+
+<section class="rounded-panel bg-white p-4 md:p-6" aria-label="Cities" i18n-aria-label>
+  <div class="mb-5 flex flex-wrap items-end justify-between gap-3.5">
+    <div class="w-full md:max-w-[420px]">
+      <label for="search" class="field-label" i18n>Search by name</label>
+      <input id="search" type="search" autocomplete="off" class="field" [(ngModel)]="query" />
+    </div>
+    @if (cities(); as cities) {
+    <p role="status" class="text-muted md:flex md:min-h-[46px] md:items-center"><ng-container i18n>{cities.length, plural, =1 {1 city} other {{{ cities.length }} cities}}</ng-container></p>
+    }
+  </div>
+
+  @if (list.failed()) {
+  <p role="alert" class="alert" i18n>The list couldn't be loaded.</p>
+  <button type="button" class="btn-secondary mt-3" (click)="list.load()" i18n>Try again</button>
+  } @else if (!cities()) {
+  <p role="status" class="text-muted" i18n>Loading…</p>
+  } @else {
+  <ul class="grid grid-cols-2 gap-x-6 md:grid-cols-3 xl:grid-cols-5">
+    @for (city of cities(); track city.id) {
+    <li class="flex min-h-[54px] items-center border-t border-line font-medium">{{ city.name }}</li>
+    } @empty {
+    <li class="col-span-full border-t border-line py-5 text-muted" i18n>Nothing found.</li>
+    }
+  </ul>
+  }
+</section>

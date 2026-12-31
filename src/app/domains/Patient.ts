@@ -1,13 +1,10 @@
-import { FormArray, FormControl } from "@angular/forms";
-
 export interface Patient{
     id: number;
-    firstName: string; 
-    lastName: string; 
-    email: string; 
-    phoneNumber: string;
-    insurance:boolean;
-    password: string;
+    firstName: string;
+    lastName: string;
+    email: string;
+    phoneNumber: string | null;
+    insurance: boolean;
 }
 
 export interface PatientDTO{
@@ -18,19 +15,11 @@ export interface PatientDTO{
 }
 
 export interface PatientRequest{
-    firstName: string; 
-    lastName: string; 
-    email: string; 
+    firstName: string;
+    lastName: string;
+    email: string;
     phoneNumber: string;
-    insurance?: boolean;
-    password: string;
-}
-
-export interface IPatientForm{
-  firstName: FormControl<string>;
-  lastName: FormControl<string>;
-  email: FormControl<string>;
-  phoneNumber: FormControl<string>;
-  insurance: FormControl<string>;
-  password: FormControl<string>;
+    insurance: boolean;
+    /** Only used when adding a patient; the backend ignores it on edits. */
+    password?: string;
 }

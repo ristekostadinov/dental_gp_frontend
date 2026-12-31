@@ -1,81 +1,38 @@
-<div class="auth-page">
-  <mat-card class="auth-card">
-    <mat-card-header>
-      <mat-card-title i18n>Create account</mat-card-title>
-    </mat-card-header>
-    <form [formGroup]="signupForm" (ngSubmit)="onSubmit()">
-      <mat-form-field>
-        <mat-label i18n>Frist Name: </mat-label>
-        <input matInput type="text" formControlName="firstName" />
-        @if(firstName?.hasError('required')){
-        <mat-error i18n>First name is <strong>required</strong></mat-error>
-        }
-      </mat-form-field>
-      <mat-form-field>
-        <mat-label i18n>Last name: </mat-label>
-        <input matInput type="text" formControlName="lastName" />
-        @if(lastName?.hasError('required')){
-        <mat-error i18n>Last name is <strong>required</strong></mat-error>
-        }
-      </mat-form-field>
-      <mat-form-field>
-        <mat-label i18n>Username: </mat-label>
-        <input matInput type="text" formControlName="username" />
-        @if(username?.hasError('required')){
-        <mat-error i18n>Username is <strong>required</strong></mat-error>
-        }
-      </mat-form-field>
-      <mat-form-field class="example-full-width">
-        <mat-label i18n>Email</mat-label>
-        <input
-          type="email"
-          matInput
-          formControlName="email"
-          placeholder="Ex. pat@example.com" i18n-placeholder
-        />
-        <mat-hint i18n>Errors appear instantly!</mat-hint>
-        @if (email?.hasError('email') && !email?.hasError('required')) {
-        <mat-error i18n>Please enter a valid email address</mat-error>
-        } @if (email?.hasError('required')) {
-        <mat-error i18n>Email is <strong>required</strong></mat-error>
-        }
-      </mat-form-field>
-      <mat-form-field>
-        <mat-label i18n>Enter your password</mat-label>
-        <input
-          matInput
-          formControlName="password"
-          [type]="hide() ? 'password' : 'text'"
-        />
-        <button
-          mat-icon-button
-          matSuffix
-          (click)="clickEvent($event)"
-          [attr.aria-label]="'Hide password'" i18n
-          [attr.aria-pressed]="hide()"
-        >
-          <mat-icon>{{ hide() ? "visibility_off" : "visibility" }}</mat-icon>
-        </button>
-        @if(password?.hasError('required')){
-        <mat-error i18n>Password is <strong>required</strong></mat-error>
-        } @if(password?.hasError('minlength') &&
-        !password?.hasError('required')){
-        <mat-error i18n>Password have to be at least 8 characters</mat-error>
-        }
-      </mat-form-field>
-      <div class="button-group">
-        <button
-          mat-stroked-button
-          color="primary"
-          type="submit"
-          class="w-75"
-          [disabled]="!signupForm.valid"
-        >
-          <span i18n>Sign Up</span>
-        </button>
-        <br />
-        <p i18n>Already have an account? <a routerLink="/login" ><span >Login</span></a></p>
+<app-auth-layout>
+  <h1 class="page-title" i18n>Create account</h1>
+
+  <form [formGroup]="signupForm" (ngSubmit)="onSubmit()" class="panel mt-6 space-y-5" novalidate>
+    <div class="grid grid-cols-2 gap-3">
+      <div>
+        <label for="firstName" class="field-label" i18n>First name</label>
+        <input id="firstName" autocomplete="given-name" formControlName="firstName" class="field" />
+        <app-field-error [control]="signupForm.controls.firstName" />
       </div>
-    </form>
-  </mat-card>
-</div>
+      <div>
+        <label for="lastName" class="field-label" i18n>Last name</label>
+        <input id="lastName" autocomplete="family-name" formControlName="lastName" class="field" />
+        <app-field-error [control]="signupForm.controls.lastName" />
+      </div>
+    </div>
+    <div>
+      <label for="username" class="field-label" i18n>Username</label>
+      <input id="username" autocomplete="nickname" formControlName="username" class="field" />
+      <app-field-error [control]="signupForm.controls.username" />
+    </div>
+    <div>
+      <label for="email" class="field-label" i18n>Email</label>
+      <input id="email" type="email" autocomplete="username" formControlName="email" class="field" />
+      <app-field-error [control]="signupForm.controls.email" />
+    </div>
+    <div>
+      <label for="password" class="field-label" i18n>Password</label>
+      <input id="password" type="password" autocomplete="new-password" formControlName="password" class="field" />
+      <app-field-error [control]="signupForm.controls.password" />
+    </div>
+    @if (failed()) {
+    <p role="alert" class="alert" i18n>The account couldn't be created. The email may already be in use.</p>
+    }
+    <button type="submit" class="btn-primary w-full" [disabled]="busy()" i18n>Create account</button>
+    <p class="text-muted"><ng-container i18n>Already have an account?</ng-container>&ngsp;<a routerLink="/login" class="font-semibold text-brand underline" i18n>Log in</a></p>
+  </form>
+</app-auth-layout>

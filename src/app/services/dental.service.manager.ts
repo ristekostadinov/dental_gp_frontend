@@ -15,7 +15,7 @@ export class DentalServiceManager{
     }
 
     save(body: DentalServiceRequest){
-      return this._httpClient.post<DentalServiceRequest>(`${environment.apiUrl}api/dental-services`,body)
+      return this._httpClient.post<DentalService>(`${environment.apiUrl}api/dental-services`,body)
     }
   
     findAll(page: number, size: number): Observable<PaginatedResponse<DentalServiceDTO>>{
@@ -27,7 +27,7 @@ export class DentalServiceManager{
     }
   
     edit(id: string, body: DentalServiceRequest){
-      return this._httpClient.put<DentalServiceRequest>(`${environment.apiUrl}api/dental-services/${id}`, body);
+      return this._httpClient.put<DentalService>(`${environment.apiUrl}api/dental-services/${id}`, body);
     }
   
     delete(id: string){

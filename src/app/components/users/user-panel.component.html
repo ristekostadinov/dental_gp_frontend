@@ -1,0 +1,81 @@
+<app-record-panel
+  [state]="this"
+  [title]="title"
+  backLabel="All users"
+  i18n-backLabel
+  [deleteLabel]="canDelete ? deleteLabel : ''"
+  [name]="name"
+  [readOnly]="readOnly"
+>
+  @if (readOnly) {
+  <div>
+    <p class="font-semibold">{{ name }}</p>
+    <p class="mt-1 break-words">{{ record()?.email }}</p>
+  </div>
+  <p class="rounded-button bg-mist p-4" i18n>Only the super admin can change admin accounts.</p>
+  } @else {
+  <div [formGroup]="form" class="space-y-4">
+    <div class="grid grid-cols-2 gap-3">
+      <div>
+        <label for="firstName" class="field-label" i18n>First name</label>
+        <input id="firstName" autocomplete="off" formControlName="firstName" class="field" />
+        <app-field-error [control]="form.controls.firstName" />
+      </div>
+      <div>
+        <label for="lastName" class="field-label" i18n>Last name</label>
+        <input id="lastName" autocomplete="off" formControlName="lastName" class="field" />
+        <app-field-error [control]="form.controls.lastName" />
+      </div>
+    </div>
+    <div>
+      <label for="username" class="field-label" i18n>Username</label>
+      <input id="username" autocomplete="off" formControlName="username" class="field" />
+      <app-field-error [control]="form.controls.username" />
+    </div>
+    <div>
+      <label for="email" class="field-label" i18n>Email</label>
+      <input id="email" type="email" autocomplete="off" formControlName="email" class="field" />
+      <app-field-error [control]="form.controls.email" />
+    </div>
+    @if (canChangeRole) {
+    <fieldset class="space-y-2">
+      <legend class="field-label" i18n>Role</legend>
+      <label class="choice">
+        <input type="radio" formControlName="role" value="CLINIC_STAFF" />
+        <span><span class="block" i18n>Clinic staff</span><span class="block text-sm text-muted" i18n>Manages visits at one clinic.</span></span>
+      </label>
+      <label class="choice">
+        <input type="radio" formControlName="role" value="ADMIN" [attr.disabled]="auth.isSuperAdmin ? null : ''" />
+        <span>
+          <span class="block" i18n>Admin</span>
+          <span class="block text-sm text-muted">
+            @if (auth.isSuperAdmin) {<ng-container i18n>Manages everything.</ng-container>} @else {<ng-container i18n>Manages everything. Only the super admin can add admins.</ng-container>}
+          </span>
+        </span>
+      </label>
+    </fieldset>
+    } @if (form.controls.role.value === 'CLINIC_STAFF') {
+    <div>
+      <label for="clinicId" class="field-label" i18n>Clinic</label>
+      <select id="clinicId" formControlName="clinicId" class="field">
+        <option [ngValue]="null" disabled i18n>Choose a clinic</option>
+        @for (clinic of clinics; track clinic.id) {
+        <option [ngValue]="clinic.id">{{ clinic.name }}</option>
+        }
+      </select>
+      <app-field-error [control]="form.controls.clinicId" />
+    </div>
+    }
+    <div>
+      <label for="password" class="field-label">
+        @if (isNew) {<ng-container i18n>Password</ng-container>} @else {<ng-container i18n>New password</ng-container>}
+      </label>
+      <input id="password" type="password" autocomplete="new-password" formControlName="password" class="field" />
+      <app-field-error [control]="form.controls.password" />
+      @if (!isNew) {
+      <p class="hint" i18n>Leave empty to keep the current one.</p>
+      }
+    </div>
+  </div>
+  }
+</app-record-panel>

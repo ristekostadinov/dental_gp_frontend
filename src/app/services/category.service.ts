@@ -13,7 +13,7 @@ export class CategoryService {
   constructor(private _httpClient: HttpClient) { }
 
     save(body: CategoryRequest){
-      return this._httpClient.post<CategoryRequest>(`${environment.apiUrl}api/categories`,body)
+      return this._httpClient.post<Category>(`${environment.apiUrl}api/categories`,body)
     }
   
     findAll(page: number, size: number): Observable<PaginatedResponse<CategoryDTO>>{
@@ -25,7 +25,7 @@ export class CategoryService {
     }
   
     edit(id: string, body: CategoryRequest){
-      return this._httpClient.put<CategoryRequest>(`${environment.apiUrl}api/categories/${id}`, body);
+      return this._httpClient.put<Category>(`${environment.apiUrl}api/categories/${id}`, body);
     }
   
     delete(id: string){

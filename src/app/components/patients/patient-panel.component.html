@@ -1,0 +1,48 @@
+<app-record-panel
+  [state]="this"
+  [title]="isNew ? addTitle : editTitle"
+  backLabel="All patients"
+  i18n-backLabel
+  deleteLabel="Delete patient"
+  i18n-deleteLabel
+  [name]="name"
+>
+  <div [formGroup]="form" class="space-y-4">
+    <div class="grid grid-cols-2 gap-3">
+      <div>
+        <label for="firstName" class="field-label" i18n>First name</label>
+        <input id="firstName" autocomplete="off" formControlName="firstName" class="field" />
+        <app-field-error [control]="form.controls.firstName" />
+      </div>
+      <div>
+        <label for="lastName" class="field-label" i18n>Last name</label>
+        <input id="lastName" autocomplete="off" formControlName="lastName" class="field" />
+        <app-field-error [control]="form.controls.lastName" />
+      </div>
+    </div>
+    <div>
+      <label for="email" class="field-label" i18n>Email</label>
+      <input id="email" type="email" autocomplete="off" formControlName="email" class="field" />
+      <app-field-error [control]="form.controls.email" />
+    </div>
+    <div>
+      <label for="phoneNumber" class="field-label" i18n>Phone</label>
+      <input id="phoneNumber" type="tel" autocomplete="off" formControlName="phoneNumber" class="field" />
+      <app-field-error [control]="form.controls.phoneNumber" />
+    </div>
+    <fieldset>
+      <legend class="field-label" i18n>Health insurance</legend>
+      <div class="grid grid-cols-[auto_1fr] gap-3">
+        <label class="choice"><input type="radio" formControlName="insurance" [value]="true" /><span i18n>Insured</span></label>
+        <label class="choice"><input type="radio" formControlName="insurance" [value]="false" /><span i18n>Not insured</span></label>
+      </div>
+    </fieldset>
+    @if (isNew) {
+    <div>
+      <label for="password" class="field-label" i18n>Password</label>
+      <input id="password" type="password" autocomplete="new-password" formControlName="password" class="field" />
+      <app-field-error [control]="form.controls.password" />
+    </div>
+    }
+  </div>
+</app-record-panel>

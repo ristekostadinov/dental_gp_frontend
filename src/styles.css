@@ -1,4 +1,128 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'tailwindcss';
+@import '@fontsource-variable/onest';
 
-html, body { height: 100%; }
-body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+/* Design tokens. Each one becomes utilities: --color-navy gives bg-navy, text-navy and so on. */
+@theme {
+  --font-sans: 'Onest Variable', system-ui, sans-serif;
+
+  /* Text and dark surfaces */
+  --color-navy: #101b3b;
+  --color-navy-active: #2d3a6b;
+  --color-navy-line: #33406b;
+  --color-navy-edge: #5a6a9c;
+  --color-navy-text: #c3cfee;
+  --color-soft: #3d4865;
+  --color-muted: #4a5570;
+  /* Buttons, links and selected visits */
+  --color-brand: #1d4ed8;
+  --color-brand-dark: #1a43b8;
+  /* Page background, hover and selection tints */
+  --color-mist: #e9eefb;
+  --color-mist-hover: #eef3fd;
+  --color-selected: #e3e9fc;
+  --color-visit: #cad7fb;
+  /* Borders, from lightest to darkest */
+  --color-line: #dde3ee;
+  --color-edge: #c5cede;
+  --color-slot: #9fb2dd;
+  --color-field: #8794b0;
+  --color-visit-edge: #6680c6;
+  /* Deleting, cancelling and errors */
+  --color-danger: #b32318;
+  --color-danger-dark: #931b12;
+  --color-danger-tint: #fdeae8;
+
+  --radius-control: 10px;
+  --radius-button: 12px;
+  --radius-panel: 18px;
+}
+
+@layer base {
+  body {
+    @apply bg-mist font-sans text-navy antialiased;
+  }
+
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    @apply outline-[3px] outline-offset-2 outline-navy;
+  }
+
+  .on-navy :focus-visible {
+    @apply outline-white;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-panel bg-white p-5 xl:p-6;
+  }
+
+  .page-title {
+    @apply text-[28px] font-bold leading-tight tracking-[-0.01em] text-navy;
+  }
+
+  .panel-title {
+    @apply text-2xl font-bold leading-tight text-navy xl:text-[21px];
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-danger {
+    @apply inline-flex min-h-[46px] items-center justify-center rounded-button px-5 text-center font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply bg-brand text-white not-disabled:hover:bg-brand-dark;
+  }
+
+  .btn-secondary {
+    @apply border-[1.5px] border-edge bg-white text-navy not-disabled:hover:bg-mist-hover;
+  }
+
+  .btn-danger {
+    @apply bg-danger text-white not-disabled:hover:bg-danger-dark;
+  }
+
+  .btn-icon {
+    @apply inline-flex size-11 shrink-0 items-center justify-center rounded-button border-[1.5px] border-edge bg-white text-navy not-disabled:hover:bg-mist-hover disabled:cursor-not-allowed disabled:opacity-40;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-sm font-semibold text-navy;
+  }
+
+  .field {
+    @apply min-h-[46px] w-full rounded-control border-[1.5px] border-field bg-white px-3 text-base text-navy;
+  }
+
+  textarea.field {
+    @apply py-2.5;
+  }
+
+  /* Replaces the browser's arrow, which sits too close to the edge */
+  select.field {
+    @apply appearance-none truncate bg-no-repeat pr-10;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23101b3b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 9l7 7 7-7'/%3E%3C/svg%3E");
+    background-position: right 12px center;
+  }
+
+  .choice {
+    @apply flex min-h-[46px] items-start gap-2.5 rounded-control border-[1.5px] border-edge bg-white px-3 py-2.5;
+  }
+
+  .choice input {
+    @apply mt-0.5 size-[18px] shrink-0 accent-brand;
+  }
+
+  .hint {
+    @apply mt-1.5 text-sm text-muted;
+  }
+
+  .alert {
+    @apply rounded-control bg-danger-tint px-3.5 py-3 text-danger-dark;
+  }
+}

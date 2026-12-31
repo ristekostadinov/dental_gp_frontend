@@ -1,46 +1,11 @@
-import { Injectable } from '@angular/core';
-import {
-  ActivatedRouteSnapshot,
-  CanActivate,
-  GuardResult,
-  MaybeAsync,
-  Router,
-  RouterStateSnapshot,
-  UrlTree,
-} from '@angular/router';
-import { CurrentUser } from '../domains/CurrentUser';
+import { inject } from '@angular/core';
+import { CanActivateFn, Router } from '@angular/router';
+import { AuthService } from '../services/auth.service';
 
-@Injectable({
-  providedIn: 'root',
-})
-export class AuthGuard implements CanActivate {
-  constructor(private router: Router) {}
+/** Sends visitors who aren't logged in to the login page. */
+export const authGuard: CanActivateFn = () =>
+  inject(AuthService).currentUserValue?.token ? true : inject(Router).createUrlTree(['/login']);
 
-  canActivate(
-    route: ActivatedRouteSnapshot,
-    state: RouterStateSnapshot
-  ): boolean | UrlTree {
-    const storedUser = localStorage.getItem('currentUser');
-    if (storedUser) {
-      try {
-        const user = JSON.parse(storedUser);
-        if (user?.token) return true;
-      } catch (e) {
-        console.error('Invalid currentUser data', e);
-      }
-    }
-
-    // Return a UrlTree instead of navigating manually
-    return this.router.createUrlTree(['/login'], {
-      queryParams: { returnUrl: state.url },
-    });
-  }
-
-  canActivateChild(
-    childRoute: ActivatedRouteSnapshot,
-    state: RouterStateSnapshot
-  ): boolean | UrlTree {
-    // just reuse the same logic
-    return this.canActivate(childRoute, state);
-  }
-}
+/** Sends clinic staff back to appointments, the only section the backend lets them manage. */
+export const adminGuard: CanActivateFn = () =>
+  inject(AuthService).isAdmin ? true : inject(Router).createUrlTree(['/appointments']);

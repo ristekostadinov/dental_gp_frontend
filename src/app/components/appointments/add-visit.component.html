@@ -1,0 +1,53 @@
+<app-side-panel title="Add visit" i18n-title backLabel="All visits" i18n-backLabel backLink="/appointments">
+  <form [formGroup]="form" (ngSubmit)="book()" class="space-y-4" novalidate>
+    <div>
+      <label for="email" class="field-label" i18n>Patient's email</label>
+      <input id="email" type="email" autocomplete="off" formControlName="email" class="field" />
+      <app-field-error [control]="form.controls.email" />
+    </div>
+    <div>
+      <label for="serviceId" class="field-label" i18n>Service</label>
+      <select id="serviceId" formControlName="serviceId" class="field">
+        <option [ngValue]="null" disabled i18n>Choose a service</option>
+        @for (service of services(); track service.id) {
+        <option [ngValue]="service.id">{{ service.name }}</option>
+        }
+      </select>
+      <app-field-error [control]="form.controls.serviceId" />
+    </div>
+    <div>
+      <label for="day" class="field-label" i18n>Day</label>
+      <select id="day" formControlName="day" class="field">
+        @for (day of days(); track day) {
+        <option [value]="day">{{ weekday(day) }}</option>
+        }
+      </select>
+    </div>
+    <div class="grid grid-cols-2 gap-3">
+      <div>
+        <label for="start" class="field-label" i18n>Starts</label>
+        <select id="start" formControlName="start" class="field">
+          @for (start of starts; track start) {
+          <option [ngValue]="start">{{ time(start) }}</option>
+          }
+        </select>
+      </div>
+      <div>
+        <label for="length" class="field-label" i18n>Length</label>
+        <select id="length" formControlName="length" class="field">
+          @for (length of lengths; track length) {
+          <option [ngValue]="length">
+            @if (length < 60) {<ng-container i18n>{{ length }} min</ng-container>} @else {<ng-container i18n>{length / 60, plural, =1 {1 hour} other {{{ length / 60 }} hours}}</ng-container>}
+          </option>
+          }
+        </select>
+      </div>
+    </div>
+    @if (conflict(); as visit) {
+    <p role="alert" class="alert" i18n>{{ visit.name }} is already booked from {{ time(visit.start) }} to {{ time(visit.end) }}. Choose another time.</p>
+    } @if (error()) {
+    <p role="alert" class="alert">{{ error() }}</p>
+    }
+    <button type="submit" class="btn-primary w-full" [disabled]="busy() || !!conflict()" i18n>Book visit</button>
+  </form>
+</app-side-panel>

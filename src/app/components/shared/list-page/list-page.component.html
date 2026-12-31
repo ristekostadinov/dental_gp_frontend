@@ -1,0 +1,91 @@
+<div class="mb-5 flex items-center justify-between gap-4" [class.max-xl:hidden]="selected()">
+  <h1 class="page-title">{{ title() }}</h1>
+  <a [routerLink]="[link(), 'new']" class="btn-primary shrink-0">{{ addLabel() }}</a>
+</div>
+
+<div class="flex items-start gap-5">
+  <section class="min-w-0 flex-1 rounded-panel bg-white p-4 md:px-3 md:pb-2 md:pt-5" [class.max-xl:hidden]="selected()" [attr.aria-label]="title()">
+    <div class="flex flex-wrap items-end gap-3.5 md:mb-2 md:px-3">
+      <div class="w-full md:w-auto md:max-w-[420px] md:flex-1">
+        <label for="search" class="field-label">{{ searchLabel() }}</label>
+        <input id="search" type="search" autocomplete="off" class="field" [(ngModel)]="query" />
+      </div>
+      <div class="hidden empty:hidden md:block"><ng-content select="[filter]"></ng-content></div>
+      @if (rows()) {
+      <p role="status" class="text-muted md:ml-auto md:flex md:min-h-[46px] md:items-center"><ng-content select="[count]"></ng-content></p>
+      }
+    </div>
+
+    @if (failed()) {
+    <div class="p-3">
+      <p role="alert" class="alert" i18n>The list couldn't be loaded.</p>
+      <button type="button" class="btn-secondary mt-3" (click)="retry.emit()" i18n>Try again</button>
+    </div>
+    } @else if (rows() === null) {
+    <p role="status" class="p-3 text-muted" i18n>Loading…</p>
+    } @else if (total() === 0) {
+    <p class="border-t border-line px-3 py-5 text-muted max-md:mt-3" i18n>Nothing found.</p>
+    } @else {
+    <ul class="mt-3 md:hidden">
+      @for (row of visibleRows(); track row.id) {
+      <li class="border-t border-line">
+        <a [routerLink]="[link(), row.id]" class="flex min-h-[60px] items-center justify-between gap-3 py-2.5">
+          <span class="min-w-0">
+            <span class="block font-semibold">{{ row.cells[0] }}</span>
+            @if (row.summary) {
+            <span class="block text-sm text-soft">{{ row.summary }}</span>
+            }
+          </span>
+          <svg aria-hidden="true" class="shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7" /></svg>
+        </a>
+      </li>
+      }
+    </ul>
+
+    <table class="hidden w-full text-left md:table">
+      <thead>
+        <tr class="border-b border-edge">
+          @for (column of columns(); track $index) {
+          <th scope="col" class="px-3 py-3 text-sm font-semibold text-muted">{{ column }}</th>
+          }
+        </tr>
+      </thead>
+      <tbody>
+        @for (row of visibleRows(); track row.id) {
+        <tr class="relative border-b border-line last:border-b-0 hover:bg-mist-hover" [class.bg-selected]="selected() === '' + row.id">
+          @for (cell of row.cells; track $index) {
+          <td class="h-[54px] px-3 py-2">
+            @if ($first) {
+            <a
+              [routerLink]="[link(), row.id]"
+              [attr.aria-current]="selected() === '' + row.id ? 'true' : null"
+              class="font-semibold after:absolute after:inset-0"
+              >{{ cell }}</a
+            >
+            } @else {
+            {{ cell }}
+            }
+          </td>
+          }
+        </tr>
+        }
+      </tbody>
+    </table>
+
+    @if (total() > pageSize()) {
+    <div class="flex items-center justify-end gap-2 border-t border-line py-3.5 md:px-3">
+      <p role="status" class="mr-2 text-muted" i18n>{{ first() + 1 }} to {{ last() }} of {{ total() }}</p>
+      <button type="button" class="btn-icon" [disabled]="page() === 0" (click)="page.set(page() - 1)" aria-label="Previous page" i18n-aria-label>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+      <button type="button" class="btn-icon" [disabled]="last() === total()" (click)="page.set(page() + 1)" aria-label="Next page" i18n-aria-label>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
+    </div>
+    } }
+  </section>
+
+  @if (selected()) {
+  <div class="w-full xl:w-80 xl:shrink-0"><ng-content select="[panel]"></ng-content></div>
+  }
+</div>

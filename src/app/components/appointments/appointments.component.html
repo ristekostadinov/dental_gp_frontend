@@ -1,0 +1,190 @@
+<div class="mb-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 md:min-h-[46px]" [class.max-xl:hidden]="id()">
+  <div>
+    <h1 class="page-title">
+      <ng-container i18n>Appointments</ng-container>
+      @if (staffClinicName(); as clinic) {<span class="max-md:hidden">&ngsp;<ng-container i18n>at {{ clinic }}</ng-container></span>}
+    </h1>
+    @if (staffClinicName(); as clinic) {
+    <p class="text-soft md:hidden">{{ clinic }}</p>
+    }
+  </div>
+  @if (isAdmin) {
+  <div class="contents md:flex md:items-center md:gap-3">
+    <div class="flex items-center gap-3 max-md:order-last max-md:w-full">
+      <label for="clinic" class="text-sm font-semibold" i18n>Clinic</label>
+      <select id="clinic" class="field md:w-[210px]" [ngModel]="clinicId()" (ngModelChange)="chooseClinic($event)">
+        @for (clinic of clinicList.items(); track clinic.id) {
+        <option [ngValue]="clinic.id">{{ clinic.name }}</option>
+        }
+      </select>
+    </div>
+    <button type="button" class="btn-primary shrink-0" [disabled]="loading || clinicId() === null" (click)="add()" i18n>Add visit</button>
+  </div>
+  }
+</div>
+
+@if (failed) {
+<div class="panel">
+  <p role="alert" class="alert" i18n>The appointments couldn't be loaded.</p>
+  <button type="button" class="btn-secondary mt-3" (click)="load()" i18n>Try again</button>
+</div>
+} @else if (loading) {
+<p role="status" class="panel text-muted" i18n>Loading…</p>
+} @else {
+<div class="flex items-start gap-5">
+  <section class="min-w-0 flex-1 rounded-panel bg-white p-3.5 md:p-4.5" [class.max-xl:hidden]="id()" aria-label="Calendar" i18n-aria-label>
+    <!-- One day, on phones -->
+    <div class="md:hidden">
+      <div class="flex items-center justify-between gap-2">
+        <button type="button" class="btn-icon" (click)="move(-1)" aria-label="Previous day" i18n-aria-label>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7" /></svg>
+        </button>
+        <h2 aria-live="polite" class="text-center font-semibold">{{ dayTitle }}</h2>
+        <button type="button" class="btn-icon" (click)="move(1)" aria-label="Next day" i18n-aria-label>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7" /></svg>
+        </button>
+      </div>
+      <div class="mt-3.5 grid grid-cols-7">
+        @for (item of days(); track item) {
+        <button
+          type="button"
+          class="flex min-h-[58px] flex-col items-center justify-center rounded-control leading-tight"
+          [class]="item === day() ? 'bg-navy text-white' : 'hover:bg-mist-hover'"
+          [attr.aria-pressed]="item === day()"
+          [attr.aria-label]="longDay(item)"
+          (click)="goTo(item)"
+        >
+          <span class="text-[13px]">{{ weekday(item) }}</span>
+          <span class="font-semibold">{{ dayNumber(item) }}</span>
+        </button>
+        }
+      </div>
+      <ul class="mt-3.5 space-y-1.5">
+        @for (item of dayList(); track $index) {
+        <li>
+          @if (item.visit; as visit) {
+          <a
+            [routerLink]="['/appointments', visit.id]"
+            class="flex min-h-[64px] items-center gap-4 rounded-control border px-3 py-2"
+            [class]="visit.cancelled ? 'border-dashed border-edge text-muted' : visit.appointment.type === 'CONSULTATION' ? 'border-visit-edge' : 'border-visit bg-visit'"
+          >
+            <span class="w-11 shrink-0">{{ time(item.start) }}</span>
+            <span class="min-w-0">
+              <span class="block font-semibold" [class.line-through]="visit.cancelled">{{ visit.name }}</span>
+              <span class="block text-sm text-soft">
+                @if (visit.appointment.dentalServiceName; as service) {<ng-container i18n>{{ service }}, until {{ time(item.end) }}</ng-container>} @else {<ng-container i18n>Until {{ time(item.end) }}</ng-container>}
+              </span>
+            </span>
+          </a>
+          } @else if (isAdmin) {
+          <button type="button" (click)="add(item)" class="flex min-h-11 w-full items-center gap-4 rounded-control border border-dashed border-slot px-3 text-left text-soft hover:bg-mist-hover">
+            <span class="w-11 shrink-0">{{ time(item.start) }}</span>
+            <span i18n>Free until {{ time(item.end) }}</span>
+          </button>
+          } @else {
+          <p class="flex min-h-11 items-center gap-4 rounded-control border border-dashed border-slot px-3 text-soft">
+            <span class="w-11 shrink-0">{{ time(item.start) }}</span>
+            <span i18n>Free until {{ time(item.end) }}</span>
+          </p>
+          }
+        </li>
+        }
+      </ul>
+      <label class="mt-3.5 flex min-h-11 items-center gap-2.5 text-soft">
+        <input type="checkbox" class="size-[18px] accent-brand" [(ngModel)]="showCancelled" />
+        <span i18n>Show cancelled</span>
+      </label>
+    </div>
+
+    <!-- The whole week -->
+    <div class="max-md:hidden">
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" class="btn-icon" (click)="move(-7)" aria-label="Previous week" i18n-aria-label>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7" /></svg>
+        </button>
+        <button type="button" class="btn-icon" (click)="move(7)" aria-label="Next week" i18n-aria-label>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7" /></svg>
+        </button>
+        <h2 aria-live="polite" class="mx-1.5 text-lg font-semibold">{{ weekTitle() }}</h2>
+        <button type="button" class="btn-secondary min-h-11 px-4" (click)="goTo(today)" i18n>Today</button>
+        <div class="ml-auto flex items-center gap-4 text-sm text-soft">
+          <span class="flex items-center gap-2"><span class="size-3.5 rounded-[4px] bg-visit"></span><ng-container i18n>Treatment</ng-container></span>
+          <span class="flex items-center gap-2"><span class="size-3.5 rounded-[4px] border border-visit-edge"></span><ng-container i18n>Consultation</ng-container></span>
+          <label class="flex min-h-11 items-center gap-2">
+            <input type="checkbox" class="size-[18px] accent-brand" [(ngModel)]="showCancelled" />
+            <span i18n>Show cancelled</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="mt-4 grid grid-cols-[50px_repeat(7,minmax(0,1fr))]">
+        <div></div>
+        @for (item of days(); track item) {
+        <div class="px-0.5">
+          <p class="flex h-[54px] flex-col items-center justify-center rounded-control leading-tight" [class]="item === today ? 'bg-navy text-white' : ''" [attr.aria-current]="item === today ? 'date' : null">
+            <span class="text-[13px]">{{ weekday(item) }}</span>
+            <span class="text-[17px] font-semibold">{{ dayNumber(item) }}</span>
+          </p>
+        </div>
+        }
+      </div>
+
+      <div class="relative mt-4 grid grid-cols-[50px_repeat(7,minmax(0,1fr))] border-b border-line" [style.height.px]="hours().to - hours().from">
+        @for (line of hours().lines; track line) {
+        <div aria-hidden="true" class="absolute inset-x-0" [style.top.px]="line - hours().from">
+          <span class="absolute -top-2.5 left-0 text-[13px] text-muted">{{ time(line) }}</span>
+          <span class="absolute left-[50px] right-0 border-t border-line"></span>
+        </div>
+        }
+        <div></div>
+        @for (column of week(); track column.day) {
+        <ul class="relative border-l border-line" [attr.aria-label]="longDay(column.day)">
+          @if (id() === 'new' && period().day === column.day) {
+          <li aria-hidden="true" class="absolute inset-x-0 bg-selected" [style.top.px]="period().start - hours().from" [style.height.px]="period().end - period().start"></li>
+          }
+          @for (item of column.visits; track item.visit.id) {
+          <li
+            class="absolute px-0.5 py-px"
+            [style.top.px]="item.visit.start - hours().from"
+            [style.height.px]="item.visit.end - item.visit.start"
+            [style.left.%]="(item.lane * 100) / item.lanes"
+            [style.width.%]="100 / item.lanes"
+          >
+            <a
+              [routerLink]="['/appointments', item.visit.id]"
+              [attr.aria-label]="describe(item.visit)"
+              [attr.aria-current]="item.visit === selected() ? 'true' : null"
+              class="block h-full overflow-hidden rounded-lg border px-1 text-[13px] leading-4 hover:border-brand"
+              [class]="item.visit === selected() ? 'border-brand bg-brand text-white' : item.visit.cancelled ? 'border-dashed border-edge bg-white text-muted line-through' : item.visit.appointment.type === 'CONSULTATION' ? 'border-visit-edge bg-white' : 'border-visit bg-visit'"
+            >
+              @if (item.visit.end - item.visit.start >= 45) {
+              <span class="block pt-1.5">{{ time(item.visit.start) }}</span>
+              <span class="block font-semibold">{{ item.visit.name }}</span>
+              } @else {
+              <span class="flex h-full items-center font-semibold"><span class="truncate">{{ shortName(item.visit.name) }}</span></span>
+              }
+            </a>
+          </li>
+          }
+        </ul>
+        }
+      </div>
+    </div>
+  </section>
+
+  @if (id()) {
+  <div class="w-full xl:w-[300px] xl:shrink-0">
+    @if (id() === 'new' && isAdmin && clinicId() !== null) {
+    <app-add-visit [clinicId]="clinicId()!" [visits]="clinicVisits()" [days]="days()" [(period)]="period" (booked)="booked($event)" />
+    } @else if (selected(); as visit) {
+    <app-visit-panel [visit]="visit" (cancelled)="cancelled($event)" />
+    } @else {
+    <div class="panel">
+      <p i18n>This visit wasn't found.</p>
+      <a routerLink="/appointments" class="btn-secondary mt-3" i18n>All visits</a>
+    </div>
+    }
+  </div>
+  }
+</div>
+}

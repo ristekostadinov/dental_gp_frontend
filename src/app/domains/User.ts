@@ -1,4 +1,4 @@
-import { Role } from "./Role"
+import { Role } from './Role';
 
 export interface User{
     id: number;
@@ -6,21 +6,24 @@ export interface User{
     lastName: string;
     username: string;
     email: string;
-    password: string;
-    roles?: Array<Role>;
+    roles: Role[];
+    clinicId: number | null;
 }
 
 export interface UserDTO{
     id: number;
     username: string;
-    roles: Array<Role>;
+    roles: Role[];
 }
 
-export interface EditUserRequest{
+export interface UserRequest{
     firstName: string;
     lastName: string;
     username: string;
     email: string;
+    /** Empty keeps the current password. */
     password: string;
-    rolesId: Array<number>;
+    rolesId: number[];
+    /** Required for clinic staff. */
+    clinicId: number | null;
 }

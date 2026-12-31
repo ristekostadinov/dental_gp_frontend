@@ -2,827 +2,776 @@
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
   <file source-language="en" target-language="mk" datatype="plaintext" original="ng2.template">
     <body>
-
-<trans-unit id="7286430803380181008" datatype="html">
-        <source>Id</source>
-        <target>Ид</target>
+      <trans-unit id="4592754924712447400" datatype="html">
+        <source>Add visit</source>
+        <target>Додај посета</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/admin/admin.component.html</context>
-          <context context-type="linenumber">7</context>
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">1</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/patient-list/patient-list.component.html</context>
-          <context context-type="linenumber">14</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5248717555542428023" datatype="html">
-        <source>Username</source>
-        <target>Корисничко име</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/admin/admin.component.html</context>
-          <context context-type="linenumber">12,13</context>
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">21,22</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="795890916060309463" datatype="html">
-        <source>Roles</source>
-        <target>Улоги</target>
+      <trans-unit id="221894725488102160" datatype="html">
+        <source>All visits</source>
+        <target>Сите посети</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/admin/admin.component.html</context>
-          <context context-type="linenumber">18,19</context>
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">1</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">184,185</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">1</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1105702734409461251" datatype="html">
-        <source>Edit/Delete</source>
-        <target>Измени/Избриши</target>
+      <trans-unit id="2496108528144730970" datatype="html">
+        <source>Patient&apos;s email</source>
+        <target>Е-пошта на пациентот</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/admin/admin.component.html</context>
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2218082343053095278" datatype="html">
+        <source>Service</source>
+        <target>Услуга</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">15,16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="945639207223093652" datatype="html">
+        <source>Choose a service</source>
+        <target>Изберете услуга</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">11,12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1286983255645370171" datatype="html">
+        <source>Day</source>
+        <target>Ден</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5265692635538057834" datatype="html">
+        <source>Starts</source>
+        <target>Почеток</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
           <context context-type="linenumber">28,29</context>
         </context-group>
+      </trans-unit>
+      <trans-unit id="2827233633791350200" datatype="html">
+        <source>Length</source>
+        <target>Траење</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/categories-list/categories-list.component.html</context>
-          <context context-type="linenumber">15,17</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/dental-service-list/dental-service-list.component.html</context>
-          <context context-type="linenumber">15,17</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/patient-list/patient-list.component.html</context>
-          <context context-type="linenumber">34,35</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/resource-list/resource-list.component.html</context>
-          <context context-type="linenumber">25,27</context>
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">36,37</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6660925946511264619" datatype="html">
-        <source> Delete </source>
-        <target> Избриши </target>
+      <trans-unit id="771135449401995553" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ length }}"/> min</source>
+        <target><x id="INTERPOLATION" equiv-text="{{ length }}"/> мин</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/admin/admin.component.html</context>
-          <context context-type="linenumber">37</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/categories-list/categories-list.component.html</context>
-          <context context-type="linenumber">41</context>
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">40</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7585826646011739428" datatype="html">
-        <source>Edit</source>
-        <target>Измени</target>
+      <trans-unit id="244542226960624004" datatype="html">
+        <source>{VAR_PLURAL, plural, =1 {1 hour} other {<x id="INTERPOLATION"/> hours}}</source>
+        <target>{VAR_PLURAL, plural, =1 {1 час} other {<x id="INTERPOLATION"/> часа}}</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/admin/admin.component.html</context>
-          <context context-type="linenumber">45</context>
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2815359446744998108" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ visit.name }}"/> is already booked from <x id="INTERPOLATION_1" equiv-text="{{ time(visit.start) }}"/> to <x id="INTERPOLATION_2" equiv-text="{{ time(visit.end) }}"/>. Choose another time.</source>
+        <target><x id="INTERPOLATION" equiv-text="{{ visit.name }}"/> веќе има закажано од <x id="INTERPOLATION_1" equiv-text="{{ time(visit.start) }}"/> до <x id="INTERPOLATION_2" equiv-text="{{ time(visit.end) }}"/>. Изберете друго време.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">47,48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7960552974592282668" datatype="html">
+        <source>Book visit</source>
+        <target>Закажи посета</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.html</context>
+          <context context-type="linenumber">51,52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4372487810944136939" datatype="html">
+        <source>The services couldn&apos;t be loaded. Close this and try again.</source>
+        <target>Услугите не можеа да се вчитаат. Затворете го ова и обидете се повторно.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.ts</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8746601232972208055" datatype="html">
+        <source>No patient has this email. Add them under Patients first.</source>
+        <target>Нема пациент со оваа е-пошта. Прво додајте го во Пациенти.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.ts</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2226454843390543353" datatype="html">
+        <source>The visit couldn&apos;t be booked. Try again in a moment.</source>
+        <target>Посетата не можеше да се закаже. Обидете се повторно за момент.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/add-visit.component.ts</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8875670014920522641" datatype="html">
+        <source>Appointments</source>
+        <target>Термини</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">4</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/dental-service-list/dental-service-list.component.html</context>
-          <context context-type="linenumber">27,28</context>
+          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.ts</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2675365010559712936" datatype="html">
+        <source>at <x id="INTERPOLATION" equiv-text="{{ clinic }}"/></source>
+        <target>во <x id="INTERPOLATION" equiv-text="{{ clinic }}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3287018307079577826" datatype="html">
+        <source>Clinic</source>
+        <target>Ординација</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">14,15</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/patient-list/patient-list.component.html</context>
-          <context context-type="linenumber">48,49</context>
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">59,60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2345812583581470433" datatype="html">
+        <source>The appointments couldn&apos;t be loaded.</source>
+        <target>Термините не можеа да се вчитаат.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">28,29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6650633628037596693" datatype="html">
+        <source>Try again</source>
+        <target>Обиди се повторно</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">29,30</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/resource-list/resource-list.component.html</context>
+          <context context-type="sourcefile">src/app/components/cities/cities.component.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/list-page/list-page.component.html</context>
+          <context context-type="linenumber">22,23</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-panel/record-panel.component.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2369742814572661392" datatype="html">
+        <source>Loading…</source>
+        <target>Се вчитува…</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">32,33</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/cities/cities.component.html</context>
+          <context context-type="linenumber">21,22</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/list-page/list-page.component.html</context>
+          <context context-type="linenumber">25,26</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-panel/record-panel.component.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3825802286872185103" datatype="html">
+        <source>Calendar</source>
+        <target>Календар</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3324233834879915508" datatype="html">
+        <source>Previous day</source>
+        <target>Претходен ден</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7468598398356612819" datatype="html">
+        <source>Next day</source>
+        <target>Следен ден</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1302908461653432043" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ service }}"/>, until <x id="INTERPOLATION_1" equiv-text="{{ time(item.end) }}"/></source>
+        <target><x id="INTERPOLATION" equiv-text="{{ service }}"/>, до <x id="INTERPOLATION_1" equiv-text="{{ time(item.end) }}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1536850590587257204" datatype="html">
+        <source>Until <x id="INTERPOLATION" equiv-text="{{ time(item.end) }}"/></source>
+        <target>До <x id="INTERPOLATION" equiv-text="{{ time(item.end) }}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">75,76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5670482798240418402" datatype="html">
+        <source>Free until <x id="INTERPOLATION" equiv-text="{{ time(item.end) }}"/></source>
+        <target>Слободно до <x id="INTERPOLATION" equiv-text="{{ time(item.end) }}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">82,83</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">87,88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3613159162053256258" datatype="html">
+        <source>Show cancelled</source>
+        <target>Прикажи откажани</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">95,96</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">115,116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4420128118950221234" datatype="html">
+        <source>Previous week</source>
+        <target>Претходна недела</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="125962421212090538" datatype="html">
+        <source>Next week</source>
+        <target>Следна недела</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6048892649018070225" datatype="html">
+        <source>Today</source>
+        <target>Денес</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">109,110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1666722586536701718" datatype="html">
+        <source>Treatment</source>
+        <target>Третман</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.ts</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4373378109268959647" datatype="html">
+        <source>Consultation</source>
+        <target>Консултација</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.ts</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6266698075685100121" datatype="html">
+        <source>This visit wasn&apos;t found.</source>
+        <target>Оваа посета не е пронајдена.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.html</context>
+          <context context-type="linenumber">183,184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1474686706933834581" datatype="html">
+        <source><x id="from" equiv-text="from"/> to <x id="to" equiv-text="to"/></source>
+        <target><x id="from" equiv-text="from"/> до <x id="to" equiv-text="to"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.ts</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4043049091728011235" datatype="html">
+        <source>Cancelled</source>
+        <target>Откажана</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/appointments.component.ts</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3973931101896534797" datatype="html">
+        <source>Date</source>
+        <target>Датум</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8497528947328199741" datatype="html">
+        <source>Time</source>
+        <target>Време</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">11,12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2812335561466891595" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ time(visit().start) }}"/> to <x id="INTERPOLATION_1" equiv-text="{{ time(visit().end) }}"/></source>
+        <target><x id="INTERPOLATION" equiv-text="{{ time(visit().start) }}"/> до <x id="INTERPOLATION_1" equiv-text="{{ time(visit().end) }}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">12,14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8650499415827640724" datatype="html">
+        <source>Type</source>
+        <target>Вид</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5611592591303869712" datatype="html">
+        <source>Status</source>
+        <target>Статус</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">25,26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="702805796649798080" datatype="html">
+        <source>Booked</source>
+        <target>Закажана</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8759676985345707309" datatype="html">
+        <source>The visit couldn&apos;t be cancelled. Try again in a moment.</source>
+        <target>Посетата не можеше да се откаже. Обидете се повторно за момент.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">32,33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8990156098116698437" datatype="html">
+        <source>Cancel visit</source>
+        <target>Откажи посета</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
           <context context-type="linenumber">37,38</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2830456585806694281" datatype="html">
-        <source>Category List</source>
-        <target>Список на категории</target>
+      <trans-unit id="3838023460449961306" datatype="html">
+        <source>Cancel this visit?</source>
+        <target>Да се откаже посетата?</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/categories-list/categories-list.component.html</context>
-          <context context-type="linenumber">2,3</context>
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">39,40</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8040881171107393560" datatype="html">
-        <source>ID</source>
-        <target>ИД</target>
+      <trans-unit id="2478020660467555359" datatype="html">
+        <source>The time becomes free for other patients.</source>
+        <target>Времето станува слободно за други пациенти.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/categories-list/categories-list.component.html</context>
-          <context context-type="linenumber">6</context>
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">41,42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="436906909753643029" datatype="html">
+        <source>Yes, cancel visit</source>
+        <target>Да, откажи ја посетата</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">43,44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1208996056779667300" datatype="html">
+        <source>Keep visit</source>
+        <target>Задржи ја посетата</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit-panel.component.html</context>
+          <context context-type="linenumber">45,46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7526055909477228280" datatype="html">
+        <source>Unknown patient</source>
+        <target>Непознат пациент</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/appointments/visit.ts</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1902100407096396858" datatype="html">
+        <source>Categories</source>
+        <target>Категории</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/categories/categories.component.ts</context>
+          <context context-type="linenumber">14</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/dental-service-list/dental-service-list.component.html</context>
-          <context context-type="linenumber">6</context>
+          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.ts</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1349547954574351547" datatype="html">
+        <source>Add category</source>
+        <target>Додај категорија</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/categories/categories.component.ts</context>
+          <context context-type="linenumber">15</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/location-list/location-list.component.html</context>
-          <context context-type="linenumber">6</context>
+          <context context-type="sourcefile">src/app/components/categories/category-panel.component.ts</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1035150703896968730" datatype="html">
+        <source>Search by name</source>
+        <target>Пребарај по име</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/categories/categories.component.ts</context>
+          <context context-type="linenumber">16</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/resource-list/resource-list.component.html</context>
-          <context context-type="linenumber">6</context>
+          <context context-type="sourcefile">src/app/components/cities/cities.component.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/services/services.component.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1947246165966906016" datatype="html">
+        <source>{VAR_PLURAL, plural, =1 {1 category} other {<x id="INTERPOLATION"/> categories}}</source>
+        <target>{VAR_PLURAL, plural, =1 {1 категорија} other {<x id="INTERPOLATION"/> категории}}</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/categories/categories.component.ts</context>
+          <context context-type="linenumber">25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="8953033926734869941" datatype="html">
         <source>Name</source>
         <target>Име</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/categories-list/categories-list.component.html</context>
-          <context context-type="linenumber">10,11</context>
+          <context context-type="sourcefile">src/app/components/categories/categories.component.ts</context>
+          <context context-type="linenumber">36</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/dental-service-list/dental-service-list.component.html</context>
-          <context context-type="linenumber">10,11</context>
+          <context context-type="sourcefile">src/app/components/categories/category-panel.component.ts</context>
+          <context context-type="linenumber">22,23</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/location-list/location-list.component.html</context>
-          <context context-type="linenumber">10,11</context>
+          <context context-type="sourcefile">src/app/components/clinics/clinic-panel.component.ts</context>
+          <context context-type="linenumber">22,23</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/resource-list/resource-list.component.html</context>
-          <context context-type="linenumber">10,11</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5377078063439833222" datatype="html">
-        <source> Edit </source>
-        <target> Измени </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/categories-list/categories-list.component.html</context>
-          <context context-type="linenumber">28</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5395154342617787590" datatype="html">
-        <source>Insert Category</source>
-        <target>Внеси категорија</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-category/create-category.component.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="963520404251594331" datatype="html">
-        <source>Category Name: </source>
-        <target>Име на категорија: </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-category/create-category.component.html</context>
-          <context context-type="linenumber">5</context>
+          <context context-type="sourcefile">src/app/components/clinics/clinics.component.ts</context>
+          <context context-type="linenumber">37</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-category/edit-category.component.html</context>
-          <context context-type="linenumber">5</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="3816015032484826312" datatype="html">
-        <source>Category name is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Името на категоријата е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжително<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-category/create-category.component.html</context>
-          <context context-type="linenumber">8,9</context>
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">44</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-category/edit-category.component.html</context>
-          <context context-type="linenumber">8,9</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="7679208670074677062" datatype="html">
-        <source> Save Category </source>
-        <target> Зачувај категорија </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-category/create-category.component.html</context>
-          <context context-type="linenumber">21,22</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="7442125524361286076" datatype="html">
-        <source>Insert Dental Service</source>
-        <target>Внеси дентална услуга</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-dental-service/create-dental-service.component.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="7337799295981133077" datatype="html">
-        <source>Service Name: </source>
-        <target>Име на услугата: </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-dental-service/create-dental-service.component.html</context>
-          <context context-type="linenumber">5</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-dental-service/edit-dental-service.component.html</context>
-          <context context-type="linenumber">5</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="2248470240601490202" datatype="html">
-        <source>Service name is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Името на услугата е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжително<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-dental-service/create-dental-service.component.html</context>
-          <context context-type="linenumber">8,9</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-dental-service/edit-dental-service.component.html</context>
-          <context context-type="linenumber">8,9</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6233058723133070722" datatype="html">
-        <source> Save Service </source>
-        <target> Зачувај услуга </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-dental-service/create-dental-service.component.html</context>
+          <context context-type="sourcefile">src/app/components/services/service-panel.component.ts</context>
           <context context-type="linenumber">21,22</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-resource/create-resource.component.html</context>
-          <context context-type="linenumber">37,38</context>
+          <context context-type="sourcefile">src/app/components/services/services.component.ts</context>
+          <context context-type="linenumber">37</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6647869671410489217" datatype="html">
-        <source>Insert Patient</source>
-        <target>Внеси пациент</target>
+      <trans-unit id="3393133458004181121" datatype="html">
+        <source>All categories</source>
+        <target>Сите категории</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
+          <context context-type="sourcefile">src/app/components/categories/category-panel.component.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6785427850041119037" datatype="html">
+        <source>Delete category</source>
+        <target>Избриши категорија</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/categories/category-panel.component.ts</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5412014831274753209" datatype="html">
+        <source>Edit category</source>
+        <target>Уреди категорија</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/categories/category-panel.component.ts</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1395992523950437476" datatype="html">
+        <source>To delete this category, first move its services to another one.</source>
+        <target>За да ја избришете категоријава, прво префрлете ги нејзините услуги во друга.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/categories/category-panel.component.ts</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9211144034861875518" datatype="html">
+        <source>Cities</source>
+        <target>Градови</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/cities/cities.component.html</context>
           <context context-type="linenumber">2,3</context>
         </context-group>
-      </trans-unit>
-      <trans-unit id="4968565958032746310" datatype="html">
-        <source>Frist Name: </source>
-        <target>Име: </target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">5</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">5</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
+          <context context-type="sourcefile">src/app/components/cities/cities.component.html</context>
           <context context-type="linenumber">6</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">8</context>
+          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.ts</context>
+          <context context-type="linenumber">32</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3285193758152706269" datatype="html">
-        <source>First name is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Името е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжително<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
+      <trans-unit id="3823934737001192902" datatype="html">
+        <source>Patients choose from this list. It can&apos;t be changed here.</source>
+        <target>Пациентите избираат од овој список. Не може да се менува тука.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">8,9</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">8,9</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">9,10</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">11,12</context>
+          <context context-type="sourcefile">src/app/components/cities/cities.component.html</context>
+          <context context-type="linenumber">3,4</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5425776166982577114" datatype="html">
-        <source>Last name: </source>
-        <target>Презиме: </target>
+      <trans-unit id="7295691307432192488" datatype="html">
+        <source>{VAR_PLURAL, plural, =1 {1 city} other {<x id="INTERPOLATION"/> cities}}</source>
+        <target>{VAR_PLURAL, plural, =1 {1 град} other {<x id="INTERPOLATION"/> градови}}</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">12</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">12</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
+          <context context-type="sourcefile">src/app/components/cities/cities.component.html</context>
           <context context-type="linenumber">13</context>
         </context-group>
+      </trans-unit>
+      <trans-unit id="6036769752727426993" datatype="html">
+        <source>The list couldn&apos;t be loaded.</source>
+        <target>Списокот не можеше да се вчита.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">15</context>
+          <context context-type="sourcefile">src/app/components/cities/cities.component.html</context>
+          <context context-type="linenumber">18,19</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/list-page/list-page.component.html</context>
+          <context context-type="linenumber">21,22</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6740999446490456340" datatype="html">
-        <source>Last name is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Презимето е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжително<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
+      <trans-unit id="8928012760668964107" datatype="html">
+        <source>Nothing found.</source>
+        <target>Нема резултати.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">15,16</context>
+          <context context-type="sourcefile">src/app/components/cities/cities.component.html</context>
+          <context context-type="linenumber">27,28</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">15,16</context>
+          <context context-type="sourcefile">src/app/components/shared/list-page/list-page.component.html</context>
+          <context context-type="linenumber">27,28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5512887594368593613" datatype="html">
+        <source>All clinics</source>
+        <target>Сите ординации</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinic-panel.component.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6263591966836002782" datatype="html">
+        <source>Delete clinic</source>
+        <target>Избриши ординација</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinic-panel.component.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6304432362546770951" datatype="html">
+        <source>Address</source>
+        <target>Адреса</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinic-panel.component.ts</context>
+          <context context-type="linenumber">27,28</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">16,17</context>
+          <context context-type="sourcefile">src/app/components/clinics/clinics.component.ts</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4902817035128594900" datatype="html">
+        <source>Description</source>
+        <target>Опис</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinic-panel.component.ts</context>
+          <context context-type="linenumber">32,33</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">18,19</context>
+          <context context-type="sourcefile">src/app/components/clinics/clinics.component.ts</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4548710864275219846" datatype="html">
+        <source>Patients see this when they choose a clinic.</source>
+        <target>Пациентите го гледаат ова кога избираат ординација.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinic-panel.component.ts</context>
+          <context context-type="linenumber">35,36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6554417423108219788" datatype="html">
+        <source>Add clinic</source>
+        <target>Додај ординација</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinic-panel.component.ts</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinics.component.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6628452331112831808" datatype="html">
+        <source>Edit clinic</source>
+        <target>Уреди ординација</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinic-panel.component.ts</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2586758933292133413" datatype="html">
+        <source>Clinics</source>
+        <target>Ординации</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinics.component.ts</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.ts</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1451886233638719685" datatype="html">
+        <source>Search by name or address</source>
+        <target>Пребарај по име или адреса</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinics.component.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2824169766348438908" datatype="html">
+        <source>{VAR_PLURAL, plural, =1 {1 clinic} other {<x id="INTERPOLATION"/> clinics}}</source>
+        <target>{VAR_PLURAL, plural, =1 {1 ординација} other {<x id="INTERPOLATION"/> ординации}}</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/clinics/clinics.component.ts</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5471645393483919590" datatype="html">
+        <source>Staff log in</source>
+        <target>Најава за персонал</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
+          <context context-type="linenumber">2,3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1030070320003163992" datatype="html">
+        <source>For clinic staff and admins.</source>
+        <target>За персонал на ординации и администратори.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
+          <context context-type="linenumber">3,5</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4768749765465246664" datatype="html">
         <source>Email</source>
         <target>Е-пошта</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">19</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">19</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">27</context>
-        </context-group>
-        <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">9</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.html</context>
+          <context context-type="linenumber">24,25</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">29</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="8876822653942344131" datatype="html">
-        <source>Please enter a valid email address</source>
-        <target>Ве молиме внесете валидна адреса за е-пошта</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">28</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">28</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">36</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">17</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">38</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="8162677855823177997" datatype="html">
-        <source>Email is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Е-поштата е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжителна<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">30,31</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">30,31</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">38,39</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">19,20</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">40,41</context>
-        </context-group>
-      </trans-unit>
-
-      <trans-unit id="5317679160053786322" datatype="html">
-        <source>Phone number: </source>
-        <target>Телефонски број: </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">35</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">35</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6752764347343034796" datatype="html">
-        <source>Phone number is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Телефонскиот број е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжителен<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">43,44</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">43,44</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="2162089820518023084" datatype="html">
-        <source>Phone number format <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/> is incorrect<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Форматот на телефонскиот број <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/> е неточен<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">45,46</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">45,46</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6479187891462614738" datatype="html">
-        <source>Medical Insurance: </source>
-        <target>Медицинско осигурување: </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">50</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="8649339084580009260" datatype="html">
-        <source>Insurance is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Осигурувањето е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжително<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">57,58</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">57,58</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="2772023564304193657" datatype="html">
-        <source>Enter your password</source>
-        <target>Внесете ја вашата лозинка</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">62</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">62</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">42</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">44</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="2323435677844786277" datatype="html">
-        <source>Password is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Лозинката е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжителна<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">78,79</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">78,79</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">58,59</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">40,41</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">60,61</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="836871632011110208" datatype="html">
-        <source>Password have to be at least 8 characters</source>
-        <target>Лозинката мора да има најмалку 8 знаци</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-patient/create-patient.component.html</context>
-          <context context-type="linenumber">80</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">80</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">61</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">43</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">63</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="4496997821224136713" datatype="html">
-        <source>Insert Resource Information</source>
-        <target>Внеси информации за ресурс</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-resource/create-resource.component.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="402785015655073812" datatype="html">
-        <source>Name: </source>
-        <target>Име: </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-resource/create-resource.component.html</context>
-          <context context-type="linenumber">5</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-resource/edit-resource.component.html</context>
-          <context context-type="linenumber">5</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="3881947232757370376" datatype="html">
-        <source>Reource name is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Името на ресурсот е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжително<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-resource/create-resource.component.html</context>
-          <context context-type="linenumber">8,9</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5174381728046394795" datatype="html">
-        <source>Address: </source>
-        <target>Адреса: </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-resource/create-resource.component.html</context>
-          <context context-type="linenumber">12</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-resource/edit-resource.component.html</context>
-          <context context-type="linenumber">12</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6931395671372870895" datatype="html">
-        <source>Resource address is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Адресата на ресурсот е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжителна<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-resource/create-resource.component.html</context>
-          <context context-type="linenumber">15,16</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-resource/edit-resource.component.html</context>
-          <context context-type="linenumber">15,16</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="4678185361290766066" datatype="html">
-        <source>Description: </source>
-        <target>Опис: </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-resource/create-resource.component.html</context>
-          <context context-type="linenumber">20</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-resource/edit-resource.component.html</context>
-          <context context-type="linenumber">20</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="3680625876844768393" datatype="html">
-        <source>Resource description is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Описот на ресурсот е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжителен<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/create-resource/create-resource.component.html</context>
           <context context-type="linenumber">23,24</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-resource/edit-resource.component.html</context>
-          <context context-type="linenumber">23,24</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="890989271484188997" datatype="html">
-        <source>Dental Service List</source>
-        <target>Список на дентални услуги</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/dental-service-list/dental-service-list.component.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="7022070615528435141" datatype="html">
-        <source>Delete</source>
-        <target>Избриши</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/dental-service-list/dental-service-list.component.html</context>
-          <context context-type="linenumber">40,41</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/location-list/location-list.component.html</context>
-          <context context-type="linenumber">15,17</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/location-list/location-list.component.html</context>
-          <context context-type="linenumber">29,30</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/patient-list/patient-list.component.html</context>
-          <context context-type="linenumber">42,43</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/resource-list/resource-list.component.html</context>
-          <context context-type="linenumber">49,50</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="843128746035767585" datatype="html">
-        <source>Edit Category</source>
-        <target>Измени категорија</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-category/edit-category.component.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="1532392930002279067" datatype="html">
-        <source>Save Category</source>
-        <target>Зачувај категорија</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-category/edit-category.component.html</context>
-          <context context-type="linenumber">20,21</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="3731739043683191066" datatype="html">
-        <source>Edit Dental Service</source>
-        <target>Измени дентална услуга</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-dental-service/edit-dental-service.component.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="7622698561359461804" datatype="html">
-        <source>Save Service</source>
-        <target>Зачувај услуга</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-dental-service/edit-dental-service.component.html</context>
-          <context context-type="linenumber">20,21</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-resource/edit-resource.component.html</context>
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
           <context context-type="linenumber">36,37</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="4105612447229991891" datatype="html">
-        <source>Edit Patient</source>
-        <target>Измени пациент</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="2347440436100797354" datatype="html">
-        <source>Ex. pat@example.com</source>
-        <target>Пр. pat@example.com</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">24</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">32</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">14</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">34</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="8866780390425613020" datatype="html">
-        <source>Errors appear instantly!</source>
-        <target>Грешките се појавуваат веднаш!</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">26</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">34</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">36</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6620912974797309336" datatype="html">
-        <source>Ex. (00)-000-000 or 000-000</source>
-        <target>Пр. (00)-000-000 или 000-000</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">40</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="1013237550975520962" datatype="html">
-        <source>Insurance: </source>
-        <target>Осигурување: </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">50</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6028184851866201680" datatype="html">
-        <source><x id="START_TAG_MAT_ICON" ctype="x-mat_icon" equiv-text="&lt;mat-icon&gt;"/><x id="INTERPOLATION" equiv-text="{{ hide() ? &quot;visibility_off&quot; : &quot;visibility&quot; }}"/><x id="CLOSE_TAG_MAT_ICON" ctype="x-mat_icon" equiv-text="&lt;/mat-icon&gt;"/></source>
-        <target><x id="START_TAG_MAT_ICON" ctype="x-mat_icon" equiv-text="&lt;mat-icon&gt;"/><x id="INTERPOLATION" equiv-text="{{ hide() ? &quot;visibility_off&quot; : &quot;visibility&quot; }}"/><x id="CLOSE_TAG_MAT_ICON" ctype="x-mat_icon" equiv-text="&lt;/mat-icon&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">75,77</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">57,59</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="3768927257183755959" datatype="html">
-        <source>Save</source>
-        <target>Зачувај</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-patient/edit-patient.component.html</context>
-          <context context-type="linenumber">91,92</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">91,92</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="4807928005565445989" datatype="html">
-        <source>Edit Resource Information</source>
-        <target>Измени информации за ресурс</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-resource/edit-resource.component.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="4982742305411047843" datatype="html">
-        <source>Resource name is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Името на ресурсот е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжително<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-resource/edit-resource.component.html</context>
-          <context context-type="linenumber">8,9</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="1211169124143348857" datatype="html">
-        <source>Edit User</source>
-        <target>Измени корисник</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">3,4</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5625146011024730344" datatype="html">
-        <source>Username: </source>
-        <target>Корисничко име: </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">20</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">22</context>
-        </context-group>
-      </trans-unit>
-
-      <trans-unit id="8135330612788735728" datatype="html">
-        <source>Username is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>required<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target>Корисничкото име е <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>задолжително<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">23,24</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">25,26</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6208528704186410935" datatype="html">
-        <source>Roles:</source>
-        <target>Улоги:</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/edit-user/edit-user.component.html</context>
-          <context context-type="linenumber">68</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.html</context>
-          <context context-type="linenumber">22,23</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6339115628075156831" datatype="html">
-        <source>Location List</source>
-        <target>Список на локации</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/location-list/location-list.component.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5207635742003539443" datatype="html">
-        <source>Sign in</source>
-        <target>Најави се</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">4</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="1228190476098535502" datatype="html">
-        <source>Enter your credentials</source>
-        <target>Внесете ги вашите податоци</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">5</context>
         </context-group>
       </trans-unit>
       <trans-unit id="1431416938026210429" datatype="html">
@@ -830,63 +779,259 @@
         <target>Лозинка</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">23</context>
+          <context context-type="linenumber">12,13</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.html</context>
+          <context context-type="linenumber">42,43</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
+          <context context-type="linenumber">28,29</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">71</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2454050363478003966" datatype="html">
-        <source>Login</source>
-        <target>Најава</target>
+      <trans-unit id="8461842260159597706" datatype="html">
+        <source>Show</source>
+        <target>Прикажи</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">54,55</context>
+          <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1267967133679326155" datatype="html">
-        <source>Create Account</source>
-        <target>Креирај сметка</target>
+      <trans-unit id="8461609631969932886" datatype="html">
+        <source>Hide</source>
+        <target>Сокриј</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/login/login.component.html</context>
-          <context context-type="linenumber">64,65</context>
+          <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="9024371143926627045" datatype="html">
-        <source>Create New Patient</source>
-        <target>Креирај нов пациент</target>
+      <trans-unit id="2336550011721758066" datatype="html">
+        <source>Log in</source>
+        <target>Најави се</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/patient-list/patient-list.component.html</context>
-          <context context-type="linenumber">5,6</context>
+          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
+          <context context-type="linenumber">24,25</context>
         </context-group>
-      </trans-unit>
-      <trans-unit id="33264646717918655" datatype="html">
-        <source>Patients list:</source>
-        <target>Список на пациенти:</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/patient-list/patient-list.component.html</context>
-          <context context-type="linenumber">9,10</context>
+          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
+          <context context-type="linenumber">36,37</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6028371114637047813" datatype="html">
-        <source>First Name</source>
+      <trans-unit id="1089884680779813665" datatype="html">
+        <source>No account? Ask an admin to add you.</source>
+        <target>Немате сметка? Побарајте од администратор да ве додаде.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/login/login.component.html</context>
+          <context context-type="linenumber">25,26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4866976157160353995" datatype="html">
+        <source>This account is for patients. Ask an admin for staff access.</source>
+        <target>Оваа сметка е за пациенти. Побарајте пристап за персонал од администратор.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/login/login.component.ts</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5680798519867533405" datatype="html">
+        <source>Wrong email or password.</source>
+        <target>Погрешна е-пошта или лозинка.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/login/login.component.ts</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8770272549727423817" datatype="html">
+        <source>Logging in didn&apos;t work. Try again in a moment.</source>
+        <target>Најавата не успеа. Обидете се повторно за момент.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/login/login.component.ts</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7705793688756303109" datatype="html">
+        <source>All patients</source>
+        <target>Сите пациенти</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4082366181984354243" datatype="html">
+        <source>Delete patient</source>
+        <target>Избриши пациент</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5342432350421167093" datatype="html">
+        <source>First name</source>
         <target>Име</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/patient-list/patient-list.component.html</context>
-          <context context-type="linenumber">19,20</context>
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">20,21</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4407559560004943843" datatype="html">
-        <source>Last Name</source>
+      <trans-unit id="3586674587150281199" datatype="html">
+        <source>Last name</source>
         <target>Презиме</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/patient-list/patient-list.component.html</context>
-          <context context-type="linenumber">24,25</context>
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.html</context>
+          <context context-type="linenumber">18,19</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
+          <context context-type="linenumber">12,13</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">25,26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3262236020277300799" datatype="html">
+        <source>Phone</source>
+        <target>Телефон</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.html</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2157406781076630783" datatype="html">
+        <source>Health insurance</source>
+        <target>Здравствено осигурување</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.html</context>
+          <context context-type="linenumber">34,35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5854231413717012523" datatype="html">
+        <source>Insured</source>
+        <target>Осигуран</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.html</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2937414441585920307" datatype="html">
+        <source>Not insured</source>
+        <target>Неосигуран</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.html</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">30,31</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1216389837801253426" datatype="html">
+        <source>Add patient</source>
+        <target>Додај пациент</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.ts</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2728569437560894692" datatype="html">
+        <source>Edit patient</source>
+        <target>Уреди пациент</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4564747818387714015" datatype="html">
+        <source>This patient also has a staff account, so only change them under Users.</source>
+        <target>Овој пациент има и сметка за персонал, затоа менувајте ја само во Корисници.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.ts</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4719171870910569866" datatype="html">
+        <source>This email is already used by another account.</source>
+        <target>Оваа е-пошта веќе се користи за друга сметка.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patient-panel.component.ts</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.ts</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2904579647410573959" datatype="html">
+        <source>Patients</source>
+        <target>Пациенти</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.ts</context>
+          <context context-type="linenumber">28</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5944488753746113803" datatype="html">
         <source>Insurance</source>
         <target>Осигурување</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/patient-list/patient-list.component.html</context>
-          <context context-type="linenumber">29,30</context>
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1616102757855967475" datatype="html">
+        <source>All</source>
+        <target>Сите</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">28,29</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/users.component.ts</context>
+          <context context-type="linenumber">30,31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6837620717572995325" datatype="html">
+        <source>{VAR_PLURAL, plural, =1 {1 patient} other {<x id="INTERPOLATION"/> patients}}</source>
+        <target>{VAR_PLURAL, plural, =1 {1 пациент} other {<x id="INTERPOLATION"/> пациенти}}</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/patients/patients.component.ts</context>
+          <context context-type="linenumber">33</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5907476126990913307" datatype="html">
@@ -894,126 +1039,485 @@
         <target>Креирај сметка</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">4</context>
+          <context context-type="linenumber">2,4</context>
         </context-group>
-      </trans-unit>
-      <trans-unit id="1466012768716286509" datatype="html">
-        <source>Sign Up</source>
-        <target>Регистрирај се</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">74,75</context>
+          <context context-type="linenumber">35,36</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1794367992943183602" datatype="html">
-        <source>Already have an account? <x id="START_LINK" ctype="x-a" equiv-text="&lt;a routerLink=&quot;/login&quot; &gt;"/><x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span &gt;"/>Login<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/><x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
-        <target>Веќе имате сметка? <x id="START_LINK" ctype="x-a" equiv-text="&lt;a routerLink=&quot;/login&quot; &gt;"/><x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span &gt;"/>Најавете се<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/><x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
+      <trans-unit id="5248717555542428023" datatype="html">
+        <source>Username</source>
+        <target>Корисничко име</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/register/register.component.html</context>
-          <context context-type="linenumber">77,78</context>
+          <context context-type="linenumber">18,19</context>
         </context-group>
-      </trans-unit>
-      <trans-unit id="5006231808537242178" datatype="html">
-        <source>Dental Service Providers</source>
-        <target>Даватели на дентални услуги</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/resource-list/resource-list.component.html</context>
-          <context context-type="linenumber">2,3</context>
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">31,32</context>
         </context-group>
-      </trans-unit>
-      <trans-unit id="6304432362546770951" datatype="html">
-        <source>Address</source>
-        <target>Адреса</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/resource-list/resource-list.component.html</context>
-          <context context-type="linenumber">15,16</context>
+          <context context-type="sourcefile">src/app/components/users/users.component.ts</context>
+          <context context-type="linenumber">46</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4902817035128594900" datatype="html">
-        <source>Description</source>
-        <target>Опис</target>
+      <trans-unit id="3121922925419102405" datatype="html">
+        <source>The account couldn&apos;t be created. The email may already be in use.</source>
+        <target>Сметката не можеше да се креира. Е-поштата можеби веќе се користи.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/resource-list/resource-list.component.html</context>
-          <context context-type="linenumber">20,21</context>
+          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
+          <context context-type="linenumber">33,35</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="140822705245800362" datatype="html">
-        <source>Username:</source>
-        <target>Корисничко име:</target>
+      <trans-unit id="5277739594710154939" datatype="html">
+        <source>Already have an account?</source>
+        <target>Веќе имате сметка?</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.html</context>
-          <context context-type="linenumber">19</context>
+          <context context-type="sourcefile">src/app/components/register/register.component.html</context>
+          <context context-type="linenumber">36</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1941405996061333892" datatype="html">
-        <source>No roles assigned</source>
-        <target>Нема доделени улоги</target>
+      <trans-unit id="9188245856763101265" datatype="html">
+        <source>All services</source>
+        <target>Сите услуги</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.html</context>
-          <context context-type="linenumber">23</context>
+          <context context-type="sourcefile">src/app/components/services/service-panel.component.ts</context>
+          <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3797778920049399855" datatype="html">
-        <source>Logout</source>
-        <target>Одјави се</target>
+      <trans-unit id="5056246488265738128" datatype="html">
+        <source>Delete service</source>
+        <target>Избриши услуга</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.html</context>
-          <context context-type="linenumber">55,56</context>
+          <context context-type="sourcefile">src/app/components/services/service-panel.component.ts</context>
+          <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2924964119830319434" datatype="html">
-        <source>Admin Application</source>
-        <target>Админ апликација</target>
+      <trans-unit id="8400469488778299459" datatype="html">
+        <source>Add service</source>
+        <target>Додај услуга</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.html</context>
-          <context context-type="linenumber">73,75</context>
+          <context context-type="sourcefile">src/app/components/services/service-panel.component.ts</context>
+          <context context-type="linenumber">31</context>
         </context-group>
-      </trans-unit>
-      <trans-unit id="2108091748797172929" datatype="html">
-        <source>Manage Users</source>
-        <target>Управување со корисници</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.ts</context>
-          <context context-type="linenumber">51</context>
+          <context context-type="sourcefile">src/app/components/services/services.component.ts</context>
+          <context context-type="linenumber">15</context>
         </context-group>
       </trans-unit>
-
-      <trans-unit id="2904579647410573959" datatype="html">
-        <source>Patients</source>
-        <target>Пациенти</target>
+      <trans-unit id="1079011061384069704" datatype="html">
+        <source>Edit service</source>
+        <target>Уреди услуга</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.ts</context>
-          <context context-type="linenumber">52</context>
+          <context context-type="sourcefile">src/app/components/services/service-panel.component.ts</context>
+          <context context-type="linenumber">32</context>
         </context-group>
       </trans-unit>
-
       <trans-unit id="7143579180750436311" datatype="html">
         <source>Services</source>
         <target>Услуги</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.ts</context>
-          <context context-type="linenumber">53</context>
+          <context context-type="sourcefile">src/app/components/services/services.component.ts</context>
+          <context context-type="linenumber">14</context>
         </context-group>
-      </trans-unit>
-
-      <trans-unit id="4022066031214545422" datatype="html">
-        <source>Locations</source>
-        <target>Локации</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/shared/nav/nav.component.ts</context>
-          <context context-type="linenumber">54</context>
+          <context context-type="linenumber">30</context>
         </context-group>
       </trans-unit>
-
-      <trans-unit id="4701853940751518055" datatype="html">
-        <source>Dental Providers</source>
-        <target>Стоматолошки провајдери</target>
+      <trans-unit id="39335880892380882" datatype="html">
+        <source>{VAR_PLURAL, plural, =1 {1 service} other {<x id="INTERPOLATION"/> services}}</source>
+        <target>{VAR_PLURAL, plural, =1 {1 услуга} other {<x id="INTERPOLATION"/> услуги}}</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/services/services.component.ts</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2909766999298580907" datatype="html">
+        <source>Dental Service Appointment</source>
+        <target>Закажување стоматолошки услуги</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/brand/brand.component.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4337012636010899131" datatype="html">
+        <source>Fill in this field.</source>
+        <target>Пополнете го ова поле.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/field-error/field-error.component.ts</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2112768397949905814" datatype="html">
+        <source>Enter a valid email address.</source>
+        <target>Внесете важечка е-пошта.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/field-error/field-error.component.ts</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7492315726169175899" datatype="html">
+        <source>Use at least <x id="INTERPOLATION" equiv-text="{{ errors[&apos;minlength&apos;].requiredLength }}"/> characters.</source>
+        <target>Користете најмалку <x id="INTERPOLATION" equiv-text="{{ errors[&apos;minlength&apos;].requiredLength }}"/> знаци.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/field-error/field-error.component.ts</context>
+          <context context-type="linenumber">15,16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1887162414079177737" datatype="html">
+        <source>Use only digits, spaces and + - ( ).</source>
+        <target>Користете само цифри, празни места и + - ( ).</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/field-error/field-error.component.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="229399954778758052" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ first() + 1 }}"/> to <x id="INTERPOLATION_1" equiv-text="{{ last() }}"/> of <x id="INTERPOLATION_2" equiv-text="{{ total() }}"/></source>
+        <target><x id="INTERPOLATION" equiv-text="{{ first() + 1 }}"/> до <x id="INTERPOLATION_1" equiv-text="{{ last() }}"/> од <x id="INTERPOLATION_2" equiv-text="{{ total() }}"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/list-page/list-page.component.html</context>
+          <context context-type="linenumber">77,78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3629960544875360046" datatype="html">
+        <source>Previous page</source>
+        <target>Претходна страница</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/list-page/list-page.component.html</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3337301694210287595" datatype="html">
+        <source>Next page</source>
+        <target>Следна страница</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/list-page/list-page.component.html</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2102825898069375693" datatype="html">
+        <source>Menu</source>
+        <target>Мени</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.html</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3815928829326879804" datatype="html">
+        <source>Main</source>
+        <target>Главно</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.html</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7507948636555938109" datatype="html">
+        <source>Log out</source>
+        <target>Одјави се</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/nav/nav.component.html</context>
+          <context context-type="linenumber">45,46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4555457172864212828" datatype="html">
+        <source>Users</source>
+        <target>Корисници</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/shared/nav/nav.component.ts</context>
-          <context context-type="linenumber">55</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/users.component.ts</context>
+          <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
-
+      <trans-unit id="7315540581019702243" datatype="html">
+        <source>You aren&apos;t allowed to do this.</source>
+        <target>Немате дозвола за ова.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-form.ts</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2650414533334902856" datatype="html">
+        <source>The server can&apos;t be reached. Try again in a moment.</source>
+        <target>Серверот е недостапен. Обидете се повторно за момент.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-form.ts</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9001389492040583323" datatype="html">
+        <source>It couldn&apos;t be deleted. It may still be in use.</source>
+        <target>Не можеше да се избрише. Можеби сè уште се користи.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-form.ts</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7567996521540607268" datatype="html">
+        <source>The changes couldn&apos;t be saved. Check the fields and try again.</source>
+        <target>Промените не можеа да се зачуваат. Проверете ги полињата и обидете се повторно.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-form.ts</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1539955362626126450" datatype="html">
+        <source>This record couldn&apos;t be loaded.</source>
+        <target>Записот не можеше да се вчита.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-panel/record-panel.component.html</context>
+          <context context-type="linenumber">3,4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3768927257183755959" datatype="html">
+        <source>Save</source>
+        <target>Зачувај</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-panel/record-panel.component.html</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7000649363168371045" datatype="html">
+        <source>Save changes</source>
+        <target>Зачувај промени</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-panel/record-panel.component.html</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5365292350251865320" datatype="html">
+        <source>Changes saved.</source>
+        <target>Промените се зачувани.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-panel/record-panel.component.html</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6789434317417078602" datatype="html">
+        <source>This can&apos;t be undone.</source>
+        <target>Ова не може да се врати.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-panel/record-panel.component.html</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7442929916086166398" datatype="html">
+        <source>Yes, delete</source>
+        <target>Да, избриши</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-panel/record-panel.component.html</context>
+          <context context-type="linenumber">28,29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4428127191260559300" datatype="html">
+        <source>Keep</source>
+        <target>Задржи</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-panel/record-panel.component.html</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6358289527581968580" datatype="html">
+        <source>Delete <x id="PH" equiv-text="this.name"/>?</source>
+        <target>Да се избрише <x id="PH" equiv-text="this.name"/>?</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/record-panel/record-panel.component.ts</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7819314041543176992" datatype="html">
+        <source>Close</source>
+        <target>Затвори</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/shared/side-panel/side-panel.component.html</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8156602685712437139" datatype="html">
+        <source>All users</source>
+        <target>Сите корисници</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8260023652094686052" datatype="html">
+        <source>Only the super admin can change admin accounts.</source>
+        <target>Само главниот администратор може да менува администраторски сметки.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">15,16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4145496584631696119" datatype="html">
+        <source>Role</source>
+        <target>Улога</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">42,43</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/users.component.ts</context>
+          <context context-type="linenumber">28,29</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/users.component.ts</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1349365192625490236" datatype="html">
+        <source>Clinic staff</source>
+        <target>Персонал на ординација</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/users.component.ts</context>
+          <context context-type="linenumber">32,33</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/domains/Role.ts</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2379234413455197609" datatype="html">
+        <source>Manages visits at one clinic.</source>
+        <target>Управува со посетите во една ординација.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5041354590769758251" datatype="html">
+        <source>Admin</source>
+        <target>Администратор</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">50,51</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/users.component.ts</context>
+          <context context-type="linenumber">31,32</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/domains/Role.ts</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9042418827068646862" datatype="html">
+        <source>Manages everything.</source>
+        <target>Управува со сè.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5041617790524777227" datatype="html">
+        <source>Manages everything. Only the super admin can add admins.</source>
+        <target>Управува со сè. Само главниот администратор може да додава администратори.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6243497463353439931" datatype="html">
+        <source>Choose a clinic</source>
+        <target>Изберете ординација</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">61,62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3588415639242079458" datatype="html">
+        <source>New password</source>
+        <target>Нова лозинка</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6141724408498391686" datatype="html">
+        <source>Leave empty to keep the current one.</source>
+        <target>Оставете празно за да ја задржите сегашната.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.html</context>
+          <context context-type="linenumber">76,77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7913022656086109932" datatype="html">
+        <source>Delete user</source>
+        <target>Избриши корисник</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.ts</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5918723526444903137" datatype="html">
+        <source>Add user</source>
+        <target>Додај корисник</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.ts</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/users.component.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1161983702291648590" datatype="html">
+        <source>Admin account</source>
+        <target>Администраторска сметка</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.ts</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7187838764371214919" datatype="html">
+        <source>Edit user</source>
+        <target>Уреди корисник</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/user-panel.component.ts</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="216985062786525780" datatype="html">
+        <source>Search by username</source>
+        <target>Пребарај по корисничко име</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/users.component.ts</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3188465277282227804" datatype="html">
+        <source>{VAR_PLURAL, plural, =1 {1 user} other {<x id="INTERPOLATION"/> users}}</source>
+        <target>{VAR_PLURAL, plural, =1 {1 корисник} other {<x id="INTERPOLATION"/> корисници}}</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/users/users.component.ts</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6276943416144151314" datatype="html">
+        <source>Super admin</source>
+        <target>Главен администратор</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/domains/Role.ts</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7285479829898965814" datatype="html">
+        <source>No role</source>
+        <target>Без улога</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/domains/Role.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
     </body>
   </file>
 </xliff>

@@ -1,0 +1,10 @@
+@if (asking()) {
+<div role="group" [attr.aria-label]="question" class="rounded-button bg-mist p-4">
+  <p class="font-semibold">{{ question }}</p>
+  <p>{{ detail }}</p>
+  <button type="button" class="btn-danger mt-3 w-full" [disabled]="busy" (click)="confirmed.emit()">{{ yes }}</button>
+  <button type="button" class="btn-secondary mt-3 w-full" [disabled]="busy" (click)="asking.set(false)">{{ no }}</button>
+</div>
+} @else {
+<button type="button" class="btn-secondary w-full text-danger!" (click)="asking.set(true)">{{ label }}</button>
+}
