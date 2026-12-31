@@ -18,16 +18,23 @@ interface Page {
 })
 export class NavComponent {
   menuOpen = signal(false);
-  pages: Page[] = [
-    { name: $localize`Patients`, route: '/patients' },
-    { name: $localize`Clinics`, route: '/clinics' },
-    { name: $localize`Services`, route: '/services' },
-    { name: $localize`Categories`, route: '/categories' },
-    { name: $localize`Cities`, route: '/cities' },
-    { name: $localize`Users`, route: '/users' },
-  ];
+  pages: Page[];
 
-  constructor(private router: Router, private authService: AuthService) {}
+  constructor(private router: Router, private authService: AuthService) {
+    this.pages = [
+      { name: $localize`Appointments`, route: '/appointments' },
+      ...(authService.isAdmin
+        ? [
+            { name: $localize`Patients`, route: '/patients' },
+            { name: $localize`Clinics`, route: '/clinics' },
+            { name: $localize`Services`, route: '/services' },
+            { name: $localize`Categories`, route: '/categories' },
+            { name: $localize`Cities`, route: '/cities' },
+            { name: $localize`Users`, route: '/users' },
+          ]
+        : []),
+    ];
+  }
 
   get username(): string {
     return this.authService.currentUserValue?.username ?? '';

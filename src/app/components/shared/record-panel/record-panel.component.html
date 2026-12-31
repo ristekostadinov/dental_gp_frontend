@@ -15,8 +15,8 @@
       @if (state.isNew) {<ng-container i18n>Save</ng-container>} @else {<ng-container i18n>Save changes</ng-container>}
     </button>
     }
-    <p role="status" class="text-soft empty:hidden">@if (state.saved()) {<ng-container i18n>Changes saved.</ng-container>}</p>
   </form>
+  <p role="status" class="mt-4 text-soft empty:hidden">@if (state.saved()) {<ng-container i18n>Changes saved.</ng-container>}</p>
   @if (deleteLabel && !state.isNew) {
   @for (id of [state.id]; track id) {
   <app-confirm

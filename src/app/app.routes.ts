@@ -1,16 +1,15 @@
 import { Routes } from '@angular/router';
 import { RegisterComponent } from './components/register/register.component';
 import { LoginComponent } from './components/login/login.component';
-import { UsersComponent } from './components/users/users.component';
+import { AppointmentsComponent } from './components/appointments/appointments.component';
 import { section } from './section';
-import { authGuard } from './guards/AuthGuard';
+import { adminGuard, authGuard } from './guards/AuthGuard';
 import { NavComponent } from './components/shared/nav/nav.component';
 
 export const routes: Routes = [
-  // Redirect the root path to /login
   {
     path: '',
-    redirectTo: '/login',
+    redirectTo: '/appointments',
     pathMatch: 'full',
   },
 
@@ -20,30 +19,36 @@ export const routes: Routes = [
     component: NavComponent,
     canActivate: [authGuard],
     children: [
-      { matcher: section('users'), component: UsersComponent },
+      // The page after logging in, so it isn't lazy
+      { matcher: section('appointments'), component: AppointmentsComponent },
+      {
+        matcher: section('users'),
+        canActivate: [adminGuard],
+        loadComponent: () => import('./components/users/users.component').then((m) => m.UsersComponent),
+      },
       {
         matcher: section('patients'),
+        canActivate: [adminGuard],
         loadComponent: () => import('./components/patients/patients.component').then((m) => m.PatientsComponent),
       },
       {
         matcher: section('clinics'),
+        canActivate: [adminGuard],
         loadComponent: () => import('./components/clinics/clinics.component').then((m) => m.ClinicsComponent),
       },
       {
-        path: 'appointment-calendar',
-        loadComponent: () =>
-          import('./components/appointment-calendar/appointment-calendar.component').then((m) => m.AppointmentCalendarComponent),
-      },
-      {
         matcher: section('categories'),
+        canActivate: [adminGuard],
         loadComponent: () => import('./components/categories/categories.component').then((m) => m.CategoriesComponent),
       },
       {
         matcher: section('services'),
+        canActivate: [adminGuard],
         loadComponent: () => import('./components/services/services.component').then((m) => m.ServicesComponent),
       },
       {
         path: 'cities',
+        canActivate: [adminGuard],
         loadComponent: () => import('./components/cities/cities.component').then((m) => m.CitiesComponent),
       },
     ],
@@ -59,9 +64,9 @@ export const routes: Routes = [
     component: LoginComponent,
   },
 
-  // Optional: catch-all for unknown routes
+  // Unknown addresses; the guard sends visitors who aren't logged in to /login
   {
     path: '**',
-    redirectTo: '/login',
+    redirectTo: '/appointments',
   },
 ];

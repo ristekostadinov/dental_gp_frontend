@@ -1,0 +1,51 @@
+<app-side-panel [title]="visit().name" backLabel="All visits" i18n-backLabel backLink="/appointments">
+  @if (visit().appointment.patientEmail; as email) {
+  <a [href]="'mailto:' + email" class="-mt-3 block break-words text-brand underline">{{ email }}</a>
+  }
+  <dl class="mt-4">
+    <div class="flex min-h-[46px] items-center justify-between gap-4 border-t border-line py-2">
+      <dt class="text-muted" i18n>Date</dt>
+      <dd class="text-right font-semibold">{{ date }}</dd>
+    </div>
+    <div class="flex min-h-[46px] items-center justify-between gap-4 border-t border-line py-2">
+      <dt class="text-muted" i18n>Time</dt>
+      <dd class="text-right font-semibold" i18n>{{ time(visit().start) }} to {{ time(visit().end) }}</dd>
+    </div>
+    <div class="flex min-h-[46px] items-center justify-between gap-4 border-t border-line py-2">
+      <dt class="text-muted" i18n>Service</dt>
+      <dd class="text-right font-semibold">{{ visit().appointment.dentalServiceName ?? '–' }}</dd>
+    </div>
+    <div class="flex min-h-[46px] items-center justify-between gap-4 border-t border-line py-2">
+      <dt class="text-muted" i18n>Type</dt>
+      <dd class="text-right font-semibold">
+        @if (visit().appointment.type === 'CONSULTATION') {<ng-container i18n>Consultation</ng-container>} @else {<ng-container i18n>Treatment</ng-container>}
+      </dd>
+    </div>
+    <div class="flex min-h-[46px] items-center justify-between gap-4 border-t border-line py-2">
+      <dt class="text-muted" i18n>Status</dt>
+      <dd class="text-right font-semibold">
+        @if (visit().cancelled) {<ng-container i18n>Cancelled</ng-container>} @else {<ng-container i18n>Booked</ng-container>}
+      </dd>
+    </div>
+  </dl>
+  @if (failed()) {
+  <p role="alert" class="alert mt-3" i18n>The visit couldn't be cancelled. Try again in a moment.</p>
+  } @if (!visit().cancelled) {
+  @for (id of [visit().id]; track id) {
+  <app-confirm
+    class="mt-4 block"
+    label="Cancel visit"
+    i18n-label
+    question="Cancel this visit?"
+    i18n-question
+    detail="The time becomes free for other patients."
+    i18n-detail
+    yes="Yes, cancel visit"
+    i18n-yes
+    no="Keep visit"
+    i18n-no
+    [busy]="busy()"
+    (confirmed)="cancel()"
+  />
+  } }
+</app-side-panel>

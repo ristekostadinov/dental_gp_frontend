@@ -1,8 +1,8 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
-import { Appointment, AppointmentDTO, AppointmentRequest } from '../domains/Appointment';
-import { environment } from '../../envinronments/environment';
 import { Observable } from 'rxjs';
+import { environment } from '../../envinronments/environment';
+import { Appointment, AppointmentRequest } from '../domains/Appointment';
 
 @Injectable({
   providedIn: 'root'
@@ -11,23 +11,16 @@ export class AppointmentService {
 
   constructor(private _httpClient: HttpClient) { }
 
-  save(body: AppointmentRequest): Observable<AppointmentRequest>{
-    return this._httpClient.post(`${environment.apiUrl}api/appointments`,body);
+  /** Every clinic's appointments for admins, only their own clinic's for clinic staff. */
+  findAll(): Observable<Appointment[]>{
+    return this._httpClient.get<Appointment[]>(`${environment.apiUrl}api/appointments`);
   }
 
-  findAll(): Observable<AppointmentDTO[]>{
-    return this._httpClient.get<AppointmentDTO[]>(`${environment.apiUrl}api/appointments`)
+  save(body: AppointmentRequest): Observable<Appointment>{
+    return this._httpClient.post<Appointment>(`${environment.apiUrl}api/appointments/create`, body);
   }
 
-  findById(id: string): Observable<Appointment>{
-    return this._httpClient.get<Appointment>(`${environment.apiUrl}api/appointments/${id}`)
-  }
-
-  edit(id: string, body: AppointmentRequest): Observable<AppointmentRequest>{
-    return this._httpClient.put<AppointmentRequest>(`${environment.apiUrl}api/appointments/${id}`,body)
-  }
-
-  delete(id: string): Observable<Appointment>{
-    return this._httpClient.delete<Appointment>(`${environment.apiUrl}api/appointments/${id}`);
+  cancel(id: number): Observable<Appointment>{
+    return this._httpClient.put<Appointment>(`${environment.apiUrl}api/appointments/${id}/cancel`, null);
   }
 }
