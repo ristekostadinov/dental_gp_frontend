@@ -80,7 +80,7 @@ export class AddVisitComponent implements OnInit {
   }
 
   weekday(day: string): string {
-    return formatDay(day, this.locale, { weekday: 'long', day: 'numeric', month: 'short' });
+    return formatDay(day, this.locale, 'EEEE d MMM');
   }
 
   book(): void {

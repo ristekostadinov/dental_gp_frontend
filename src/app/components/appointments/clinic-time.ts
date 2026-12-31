@@ -1,3 +1,5 @@
+import { formatDate } from '@angular/common';
+
 /**
  * Appointments happen in the clinics' local time, whatever zone the browser is in. Days are
  * YYYY-MM-DD strings and times are minutes since midnight, both in that zone.
@@ -59,8 +61,7 @@ export function formatTime(minutes: number): string {
   return `${String(Math.floor(minutes / 60)).padStart(2, '0')}:${String(minutes % 60).padStart(2, '0')}`;
 }
 
-export function formatDay(day: string, locale: string, options: Intl.DateTimeFormatOptions): string {
-  // Day before month, as in the rest of the app
-  const language = locale.startsWith('en') ? 'en-GB' : locale;
-  return new Intl.DateTimeFormat(language, { ...options, timeZone: 'UTC' }).format(new Date(day)).replace(',', '');
+/** Uses Angular's locale data, because browsers don't have Macedonian month and day names for Intl. */
+export function formatDay(day: string, locale: string, format: string): string {
+  return formatDate(new Date(day), format, locale, 'UTC');
 }

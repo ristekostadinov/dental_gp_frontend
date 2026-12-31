@@ -74,8 +74,8 @@ export class AppointmentsComponent {
   weekTitle = computed(() => {
     const [first, last] = [this.days()[0], this.days()[6]];
     const sameMonth = first.slice(0, 7) === last.slice(0, 7);
-    const from = formatDay(first, this.locale, { day: 'numeric', ...(sameMonth ? {} : { month: 'long' }) });
-    const to = `${formatDay(last, this.locale, { day: 'numeric', month: 'long' })} ${last.slice(0, 4)}`;
+    const from = formatDay(first, this.locale, sameMonth ? 'd' : 'd MMMM');
+    const to = formatDay(last, this.locale, 'd MMMM y');
     return $localize`${from}:from: to ${to}:to:`;
   });
 
@@ -116,11 +116,11 @@ export class AppointmentsComponent {
   }
 
   longDay(day: string): string {
-    return formatDay(day, this.locale, { weekday: 'long', day: 'numeric', month: 'long' });
+    return formatDay(day, this.locale, 'EEEE d MMMM');
   }
 
   weekday(day: string): string {
-    return formatDay(day, this.locale, { weekday: 'short' });
+    return formatDay(day, this.locale, 'EEE');
   }
 
   dayNumber(day: string): string {

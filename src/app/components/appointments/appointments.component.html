@@ -154,7 +154,7 @@
               [routerLink]="['/appointments', item.visit.id]"
               [attr.aria-label]="describe(item.visit)"
               [attr.aria-current]="item.visit === selected() ? 'true' : null"
-              class="block h-full overflow-hidden rounded-lg border px-1.5 text-[13px] leading-4 hover:border-brand"
+              class="block h-full overflow-hidden rounded-lg border px-1 text-[13px] leading-4 hover:border-brand"
               [class]="item.visit === selected() ? 'border-brand bg-brand text-white' : item.visit.cancelled ? 'border-dashed border-edge bg-white text-muted line-through' : item.visit.appointment.type === 'CONSULTATION' ? 'border-visit-edge bg-white' : 'border-visit bg-visit'"
             >
               @if (item.visit.end - item.visit.start >= 45) {

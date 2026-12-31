@@ -22,7 +22,7 @@ export class VisitPanelComponent {
   private locale = inject(LOCALE_ID);
 
   get date(): string {
-    return formatDay(this.visit().day, this.locale, { weekday: 'long', day: 'numeric', month: 'long' });
+    return formatDay(this.visit().day, this.locale, 'EEEE d MMMM');
   }
 
   cancel(): void {
