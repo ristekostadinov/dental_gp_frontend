@@ -1,27 +1,43 @@
-# DentalGpFrontend
+# Dental Service Appointment: admin app
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 19.
+The web app that admins and clinic staff use to manage appointments, patients, clinics, services and users. It is built with Angular 22 and Tailwind 4, in English and Macedonian.
 
-## Development server
+This repository is only the frontend. It needs the backend running at `http://localhost:8080/`; the address is set in `src/envinronments/environment.ts`.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## Getting started
 
-## Code scaffolding
+You need Node 22.22.3 or newer in the 22 series, 24.15 or newer in the 24 series, or 26 and up.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+```bash
+npm install
+npm start          # http://localhost:4200
+```
 
-## Build
+Log in with a staff or admin account. Patient accounts are turned away.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Commands
 
-## Running unit tests
+| Command | What it does |
+|---|---|
+| `npm start` | Runs the app in English |
+| `npx ng serve --configuration mk` | Runs the app in Macedonian |
+| `npm run build` | Production build in English, into `dist/`. Fails if the initial bundle exceeds 1 MB |
+| `npx ng build --configuration production,mk` | Production build in Macedonian |
+| `npx ng test --watch=false --browsers=ChromeHeadless` | Runs all tests once |
+| `npx ng extract-i18n --output-path src/assets/i18n` | Collects the texts to translate |
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+The tests need Chrome. To use Edge instead, set `CHROME_BIN` to the path of `msedge.exe`.
 
-## Running end-to-end tests
+## Who sees what
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+| Role | Access |
+|---|---|
+| Super admin | Everything, including admin accounts |
+| Admin | Everything, but can't change other admins' accounts |
+| Clinic staff | Appointments of their own clinic: view and cancel, not add yet |
+| Patient | Can't log in here |
 
-## Further help
+## Documentation
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- [Components](docs/components.md): how the screens are built, what each shared component does, and how to add a section.
+- [What the redesign changed](docs/redesign-changes.md): where each old component and address went.

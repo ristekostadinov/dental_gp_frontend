@@ -19,7 +19,9 @@ npx ng test --watch=false --browsers=ChromeHeadless --include='src/app/component
 
 Karma needs Chrome. Without it, point `CHROME_BIN` at another Chromium browser such as Edge (`C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe`).
 
-There is no lint or e2e setup (the README's `ng e2e` does not work).
+There is no lint or e2e setup.
+
+`docs/components.md` describes the shared components and how to add a section; update it when they change. `docs/redesign-changes.md` maps components and addresses from before the redesign to the current ones.
 
 ## Architecture
 
